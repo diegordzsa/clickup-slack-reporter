@@ -1,15 +1,15 @@
 {
-  "timestamp": "2026-11-28T14:16:34.897717",
+  "timestamp": "2026-11-29T14:19:43.899607",
   "tasks": {
     "1an4hvw7v3p": {
       "name": "TOF-L74-C410 Drama Situaciones-Leonidas-CSDavid",
-      "status": "assigned",
+      "status": "en curso",
       "assignee": "Leonidas",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw7v3p",
       "date_created": "2026-11-27T16:00:32.136000+00:00",
-      "date_updated": "2026-11-27T16:06:41.078000+00:00",
+      "date_updated": "2026-11-28T19:35:44.255000+00:00",
       "date_done": null
     },
     "1an4hvw7v3m": {
@@ -91,14 +91,14 @@
     },
     "1an4hvw7k2e": {
       "name": "TOF-L72-C429 Clon La barra-Ester-CSLeonidas",
-      "status": "en curso",
+      "status": "aprobado",
       "assignee": "Ester Vosniuk",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw7k2e",
       "date_created": "2026-11-25T18:14:26.184000+00:00",
-      "date_updated": "2026-11-27T23:59:23.654000+00:00",
-      "date_done": null
+      "date_updated": "2026-11-28T18:55:53.545000+00:00",
+      "date_done": "2026-11-28T18:55:53.545000+00:00"
     },
     "1an4hvw7fq2": {
       "name": "MOF-L68-C409 Teoria-Gonzalo-CSDavid",
@@ -146,58 +146,58 @@
     },
     "1an4hvw77uv": {
       "name": "BOF-L72-C435 Keeps No Esperes-Ester-CSLeonidas",
-      "status": "en curso",
+      "status": "aprobado",
       "assignee": "Ester Vosniuk",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw77uv",
       "date_created": "2026-11-23T16:03:36.212000+00:00",
-      "date_updated": "2026-11-26T06:48:22.814000+00:00",
-      "date_done": null
+      "date_updated": "2026-11-28T19:06:21.690000+00:00",
+      "date_done": "2026-11-28T18:55:04.268000+00:00"
     },
     "1an4hvw77uu": {
       "name": "BOF-L72-C434 Keeps Ya Lo He Probado Todo-Ester-CSLeonidas",
-      "status": "en curso",
+      "status": "aprobado",
       "assignee": "Ester Vosniuk",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw77uu",
       "date_created": "2026-11-23T16:03:35.234000+00:00",
-      "date_updated": "2026-11-27T23:59:56.132000+00:00",
-      "date_done": null
+      "date_updated": "2026-11-28T19:06:20.946000+00:00",
+      "date_done": "2026-11-28T18:54:18.498000+00:00"
     },
     "1an4hvw77ut": {
       "name": "MOF-L72-C433 Keeps Entradas y Coronilla-Ester-CSLeonidas",
-      "status": "en curso",
+      "status": "aprobado",
       "assignee": "Ester Vosniuk",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw77ut",
       "date_created": "2026-11-23T16:03:33.593000+00:00",
-      "date_updated": "2026-11-28T02:14:28.129000+00:00",
-      "date_done": null
+      "date_updated": "2026-11-28T19:06:20.219000+00:00",
+      "date_done": "2026-11-28T18:53:15.517000+00:00"
     },
     "1an4hvw77ur": {
       "name": "MOF-L72-C432 Keeps Lo Probé Todo-Ester-CSLeonidas",
-      "status": "en curso",
+      "status": "aprobado",
       "assignee": "Ester Vosniuk",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw77ur",
       "date_created": "2026-11-23T16:03:32.219000+00:00",
-      "date_updated": "2026-11-26T06:47:51.106000+00:00",
-      "date_done": null
+      "date_updated": "2026-11-28T19:06:19.474000+00:00",
+      "date_done": "2026-11-28T18:56:27.462000+00:00"
     },
     "1an4hvw77uq": {
       "name": "TOF-L72-C430 Clon La pillada-Ester-CSLeonidas",
-      "status": "en curso",
+      "status": "aprobado",
       "assignee": "Ester Vosniuk",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw77uq",
       "date_created": "2026-11-23T16:03:30.247000+00:00",
-      "date_updated": "2026-11-28T00:01:17.896000+00:00",
-      "date_done": null
+      "date_updated": "2026-11-28T19:06:18.513000+00:00",
+      "date_done": "2026-11-28T18:51:49.677000+00:00"
     },
     "1an4hvw77up": {
       "name": "TOF-L72-C429 Clon NUEVO (por elegir)-Ester-CSLeonidas",
@@ -817,13 +817,13 @@
     },
     "869fmzj19": {
       "name": "TOF-L69-424- Drama ad- Leonidas - CSalberto",
-      "status": "revisión",
+      "status": "en curso",
       "assignee": "Leonidas",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/869fmzj19",
       "date_created": "2026-10-29T01:10:05.797000+00:00",
-      "date_updated": "2026-11-25T18:50:09.684000+00:00",
+      "date_updated": "2026-11-28T22:04:31.402000+00:00",
       "date_done": null
     },
     "869fmxf7p": {
@@ -14721,46 +14721,46 @@
     },
     "1an4hvw77w7": {
       "name": "BOF-UVO-C02 Inyección-IA-CSLeonidas",
-      "status": "lanzar",
+      "status": "lanzado-hecho",
       "assignee": "Leonidas",
       "client": "ZENDI",
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/1an4hvw77w7",
       "date_created": "2026-11-23T16:07:36.225000+00:00",
-      "date_updated": "2026-11-25T08:41:13.578000+00:00",
+      "date_updated": "2026-11-28T19:00:02.857000+00:00",
       "date_done": "2026-11-25T08:41:10.534000+00:00"
     },
     "1an4hvw77w6": {
       "name": "BOF-UVO-C01 Última Oportunidad-IA-CSLeonidas",
-      "status": "lanzar",
+      "status": "lanzado-hecho",
       "assignee": "Leonidas",
       "client": "ZENDI",
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/1an4hvw77w6",
       "date_created": "2026-11-23T16:07:34.901000+00:00",
-      "date_updated": "2026-11-26T15:44:45.037000+00:00",
+      "date_updated": "2026-11-28T20:15:43.481000+00:00",
       "date_done": "2026-11-26T15:44:45.037000+00:00"
     },
     "1an4hvw77w5": {
       "name": "BOF-LYM-C03 Termina Hoy-IA-CSLeonidas",
-      "status": "lanzar",
+      "status": "lanzado-hecho",
       "assignee": "Leonidas",
       "client": "ZENDI",
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/1an4hvw77w5",
       "date_created": "2026-11-23T16:07:33.754000+00:00",
-      "date_updated": "2026-11-25T08:40:33.796000+00:00",
+      "date_updated": "2026-11-28T19:00:04.498000+00:00",
       "date_done": "2026-11-25T08:40:33.796000+00:00"
     },
     "1an4hvw77w4": {
       "name": "BOF-LYM-C02 Black Friday Esta Noche-IA-CSLeonidas",
-      "status": "lanzar",
+      "status": "lanzado-hecho",
       "assignee": "Leonidas",
       "client": "ZENDI",
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/1an4hvw77w4",
       "date_created": "2026-11-23T16:07:32.599000+00:00",
-      "date_updated": "2026-11-28T04:17:05.015000+00:00",
+      "date_updated": "2026-11-28T20:15:44.440000+00:00",
       "date_done": "2026-11-28T04:17:05.015000+00:00"
     },
     "1an4hvw77w3": {
@@ -14776,58 +14776,58 @@
     },
     "1an4hvw77w2": {
       "name": "MOF-UVO-C05 Fundador Fábrica-Jimay-CSLeonidas",
-      "status": "en proceso",
+      "status": "lanzar",
       "assignee": "Jimay Montiel, Leonidas",
       "client": "ZENDI",
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/1an4hvw77w2",
       "date_created": "2026-11-23T16:07:17.348000+00:00",
-      "date_updated": "2026-11-28T07:26:54.698000+00:00",
-      "date_done": null
+      "date_updated": "2026-11-28T17:07:04.950000+00:00",
+      "date_done": "2026-11-28T17:07:04.950000+00:00"
     },
     "1an4hvw77w1": {
       "name": "MOF-UVO-C04 Disculpa Pública-Jimay-CSLeonidas",
-      "status": "en proceso",
+      "status": "lanzar",
       "assignee": "Leonidas, Jimay Montiel",
       "client": "ZENDI",
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/1an4hvw77w1",
       "date_created": "2026-11-23T16:07:15.843000+00:00",
-      "date_updated": "2026-11-27T23:38:49.820000+00:00",
-      "date_done": null
+      "date_updated": "2026-11-28T17:10:55.958000+00:00",
+      "date_done": "2026-11-28T17:10:55.958000+00:00"
     },
     "1an4hvw77w0": {
       "name": "MOF-UVO-C03 Pixar Digestión-Jimay-CSLeonidas",
-      "status": "en proceso",
+      "status": "lanzar",
       "assignee": "Leonidas, Jimay Montiel",
       "client": "ZENDI",
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/1an4hvw77w0",
       "date_created": "2026-11-23T16:07:14.825000+00:00",
-      "date_updated": "2026-11-28T07:22:44.660000+00:00",
-      "date_done": null
+      "date_updated": "2026-11-28T17:10:51.845000+00:00",
+      "date_done": "2026-11-28T17:10:51.845000+00:00"
     },
     "1an4hvw77vz": {
       "name": "MOF-UVO-C02 Anime Por Dentro-Jimay-CSLeonidas",
-      "status": "en proceso",
+      "status": "lanzar",
       "assignee": "Jimay Montiel, Leonidas",
       "client": "ZENDI",
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/1an4hvw77vz",
       "date_created": "2026-11-23T16:07:13.785000+00:00",
-      "date_updated": "2026-11-28T07:21:55.827000+00:00",
-      "date_done": null
+      "date_updated": "2026-11-28T17:08:36.611000+00:00",
+      "date_done": "2026-11-28T17:08:36.611000+00:00"
     },
     "1an4hvw77vy": {
       "name": "MOF-UVO-C01 Esqueletos-Jimay-CSLeonidas",
-      "status": "en proceso",
+      "status": "lanzar",
       "assignee": "Leonidas, Jimay Montiel",
       "client": "ZENDI",
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/1an4hvw77vy",
       "date_created": "2026-11-23T16:07:12.637000+00:00",
-      "date_updated": "2026-11-28T07:20:24.319000+00:00",
-      "date_done": null
+      "date_updated": "2026-11-28T17:07:12.372000+00:00",
+      "date_done": "2026-11-28T17:07:12.372000+00:00"
     },
     "1an4hvw77vx": {
       "name": "TOF-LYM-C05 Gimnasio-Daniel-CSLeonidas",
@@ -14864,24 +14864,24 @@
     },
     "1an4hvw77vr": {
       "name": "TOF-LYM-C02 Sargento Barbacoa-Daniel-CSLeonidas",
-      "status": "en proceso",
+      "status": "borrador",
       "assignee": "Leonidas, Daniel Meneses (Daniel Meneses)",
       "client": "ZENDI",
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/1an4hvw77vr",
       "date_created": "2026-11-23T16:06:51.273000+00:00",
-      "date_updated": "2026-11-26T06:59:18.369000+00:00",
+      "date_updated": "2026-11-29T01:05:21.195000+00:00",
       "date_done": null
     },
     "1an4hvw77vq": {
       "name": "TOF-LYM-C01 Primer Año Sobria-Daniel-CSLeonidas",
-      "status": "lanzar",
+      "status": "lanzado-hecho",
       "assignee": "Leonidas, Daniel Meneses (Daniel Meneses)",
       "client": "ZENDI",
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/1an4hvw77vq",
       "date_created": "2026-11-23T16:06:49.389000+00:00",
-      "date_updated": "2026-11-28T04:18:46.749000+00:00",
+      "date_updated": "2026-11-28T20:15:45.808000+00:00",
       "date_done": "2026-11-28T04:18:46.749000+00:00"
     },
     "1an4hvw6kej": {
