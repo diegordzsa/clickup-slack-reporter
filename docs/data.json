@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T14:20:00.881681+00:00",
-  "snapshot_timestamp": "2026-11-29T14:19:43.899607",
+  "generated_at": "2026-11-30T17:01:12.485874+00:00",
+  "snapshot_timestamp": "2026-11-30T17:00:38.717862",
   "editors": [
     "Alejandra Ramirez",
     "Andres Parias",
@@ -231,8 +231,8 @@
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "assignees": [
-        "Ester Vosniuk",
-        "Leonidas"
+        "Leonidas",
+        "Ester Vosniuk"
       ],
       "date_created": "2026-11-17T12:27:19.746000+00:00",
       "date_done": "2026-11-21T09:00:18.490000+00:00",
@@ -11881,6 +11881,19 @@
       "url": "https://app.clickup.com/t/869fpyp3k"
     },
     {
+      "task_id": "869fptwrb",
+      "name": "Banner BlackFriday",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "assignees": [
+        "Olga Vasquez"
+      ],
+      "date_created": "2026-11-11T21:59:01.911000+00:00",
+      "date_done": "2026-11-23T11:54:38.531000+00:00",
+      "lead_time_hours": 277.93,
+      "url": "https://app.clickup.com/t/869fptwrb"
+    },
+    {
       "task_id": "869fptwbu",
       "name": "Banner Pre-BlackFriday",
       "client": "Lyssoderma",
@@ -14807,6 +14820,32 @@
   ],
   "currently_assigned": [
     {
+      "task_id": "1an4hvw7zh4",
+      "name": "TOF-L74-Drama Ascensor Corea-Leonidas-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "asignado",
+      "status": "assigned",
+      "assignees": [
+        "Leonidas"
+      ],
+      "date_created": "2026-11-30T09:21:49.704000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw7zh4"
+    },
+    {
+      "task_id": "1an4hvw7zh3",
+      "name": "TOF-L74-Drama Ascensor Corea-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "asignado",
+      "status": "assigned",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-11-30T09:21:48.604000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw7zh3"
+    },
+    {
       "task_id": "1an4hvw7v3p",
       "name": "TOF-L74-C410 Drama Situaciones-Leonidas-CSDavid",
       "client": "HAIR BIOLABS",
@@ -14831,19 +14870,6 @@
       ],
       "date_created": "2026-11-27T16:00:29.866000+00:00",
       "url": "https://app.clickup.com/t/1an4hvw7v3m"
-    },
-    {
-      "task_id": "1an4hvw7v3k",
-      "name": "TOF-L74-C410 Drama Situaciones-Gonzalo-CSDavid",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "category": "en_curso",
-      "status": "en curso",
-      "assignees": [
-        "Gonzalo Flores"
-      ],
-      "date_created": "2026-11-27T16:00:28.183000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw7v3k"
     },
     {
       "task_id": "1an4hvw7v16",
@@ -14883,6 +14909,19 @@
       ],
       "date_created": "2026-11-27T11:18:54.247000+00:00",
       "url": "https://app.clickup.com/t/1an4hvw7tpv"
+    },
+    {
+      "task_id": "1an4hvw7tpu",
+      "name": "L74-TOF-Yapper Aniversario #1-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "en_curso",
+      "status": "en curso",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-11-27T11:18:53.087000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw7tpu"
     },
     {
       "task_id": "1an4hvw7k2e",
@@ -15080,6 +15119,32 @@
       "url": "https://app.clickup.com/t/869cnc4fj"
     },
     {
+      "task_id": "1an4hvw7zvb",
+      "name": "TOF-L20-Drama Ascensor Corea-Leonidas-CSDavid",
+      "client": "HAIR BIOLABS MX",
+      "list": "Producción USA",
+      "category": "asignado",
+      "status": "assigned",
+      "assignees": [
+        "Leonidas"
+      ],
+      "date_created": "2026-11-30T10:03:49.379000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw7zvb"
+    },
+    {
+      "task_id": "1an4hvw7zv8",
+      "name": "TOF-L20-Drama Ascensor Corea-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS MX",
+      "list": "Producción USA",
+      "category": "asignado",
+      "status": "assigned",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-11-30T10:03:48.231000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw7zv8"
+    },
+    {
       "task_id": "1an4hvw7tr1",
       "name": "TOF-L20-C48 Yapper #1 Aniversario-Cristian-CSDavid",
       "client": "HAIR BIOLABS MX",
@@ -15136,8 +15201,8 @@
       "name": "TOF-L19-C44 Story telling #1-Yesenia-CSDavid",
       "client": "HAIR BIOLABS MX",
       "list": "Producción USA",
-      "category": "asignado",
-      "status": "assigned",
+      "category": "en_curso",
+      "status": "en curso",
       "assignees": [
         "Yesenia Casas Usuga"
       ],
@@ -15156,6 +15221,58 @@
       ],
       "date_created": "2026-11-17T09:14:39.322000+00:00",
       "url": "https://app.clickup.com/t/1an4hvw6590"
+    },
+    {
+      "task_id": "1an4hvw805c",
+      "name": "L18-Puerta Cerrada-VX #VSL B-Roll-Cristian",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "asignado",
+      "status": "assigned",
+      "assignees": [
+        "Cristian Echeverri"
+      ],
+      "date_created": "2026-11-30T10:52:28.491000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw805c"
+    },
+    {
+      "task_id": "1an4hvw805b",
+      "name": "L18-Entrevista en la calle-VX #Entrevista-Cristian",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "asignado",
+      "status": "assigned",
+      "assignees": [
+        "Cristian Echeverri"
+      ],
+      "date_created": "2026-11-30T10:51:59.661000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw805b"
+    },
+    {
+      "task_id": "1an4hvw7w1y",
+      "name": "Concepto Propio - #2 - tu crema cara no sirve - CsGonzalo-VX",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "aprobado",
+      "status": "approved",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-11-28T00:00:09.214000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw7w1y"
+    },
+    {
+      "task_id": "1an4hvw7quh",
+      "name": "L17-Fábrica de Cólageno-VX #Podcast-Dayana",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "revision",
+      "status": "revision",
+      "assignees": [
+        "Dayana Caicedo"
+      ],
+      "date_created": "2026-11-26T18:57:16.901000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw7quh"
     },
     {
       "task_id": "1an4hvw7que",
@@ -15314,17 +15431,30 @@
       "url": "https://app.clickup.com/t/1an4hvw77w8"
     },
     {
-      "task_id": "869fptwrb",
-      "name": "Banner BlackFriday",
+      "task_id": "1an4hvw61n4",
+      "name": "L16-Rellenos Líneas de Marioneta-VX #VSL Autoridad-Cristian",
       "client": "Lyssoderma",
       "list": "Producción",
-      "category": "aprobado",
-      "status": "approved",
+      "category": "revision",
+      "status": "revision",
       "assignees": [
-        "Olga Vasquez"
+        "Cristian Echeverri"
       ],
-      "date_created": "2026-11-11T21:59:01.911000+00:00",
-      "url": "https://app.clickup.com/t/869fptwrb"
+      "date_created": "2026-11-16T11:05:34.831000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw61n4"
+    },
+    {
+      "task_id": "869fpgwnc",
+      "name": "L15-Menopausia-ITER1-VX #Autoridad-Cristian",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "revision",
+      "status": "revision",
+      "assignees": [
+        "Cristian Echeverri"
+      ],
+      "date_created": "2026-11-09T16:44:09.579000+00:00",
+      "url": "https://app.clickup.com/t/869fpgwnc"
     },
     {
       "task_id": "869fn6pny",
@@ -15926,34 +16056,6 @@
       ],
       "date_created": "2026-11-23T16:06:57.118000+00:00",
       "url": "https://app.clickup.com/t/1an4hvw77vx"
-    },
-    {
-      "task_id": "1an4hvw77vv",
-      "name": "TOF-LYM-C04 Lo Que Le Pasa Al Cuerpo",
-      "client": "ZENDI",
-      "list": "Producción ZENDI",
-      "category": "en_curso",
-      "status": "en proceso",
-      "assignees": [
-        "Daniel Meneses (daniel Meneses)",
-        "Leonidas"
-      ],
-      "date_created": "2026-11-23T16:06:55.144000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw77vv"
-    },
-    {
-      "task_id": "1an4hvw77vu",
-      "name": "TOF-LYM-C03 El Veterano-Daniel-CSLeonidas",
-      "client": "ZENDI",
-      "list": "Producción ZENDI",
-      "category": "en_curso",
-      "status": "en proceso",
-      "assignees": [
-        "Leonidas",
-        "Daniel Meneses (daniel Meneses)"
-      ],
-      "date_created": "2026-11-23T16:06:53.699000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw77vu"
     },
     {
       "task_id": "869fq0ny1",
@@ -21106,15 +21208,85 @@
       "category": "completado",
       "assignee": "Daniel Meneses (daniel Meneses)",
       "url": "https://app.clickup.com/t/1an4hvw77vq"
+    },
+    {
+      "ts": "2026-11-30T17:01:12.349804+00:00",
+      "task_id": "1an4hvw7tpu",
+      "name": "L74-TOF-Yapper Aniversario #1-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "en_curso",
+      "assignee": "Gonzalo Flores",
+      "url": "https://app.clickup.com/t/1an4hvw7tpu"
+    },
+    {
+      "ts": "2026-11-30T17:01:12.349804+00:00",
+      "task_id": "1an4hvw7mq6",
+      "name": "TOF-L19-C44 Story telling #1-Yesenia-CSDavid",
+      "client": "HAIR BIOLABS MX",
+      "list": "Producción USA",
+      "category": "en_curso",
+      "assignee": "Yesenia Casas Usuga",
+      "url": "https://app.clickup.com/t/1an4hvw7mq6"
+    },
+    {
+      "ts": "2026-11-30T17:01:12.349804+00:00",
+      "task_id": "1an4hvw7quh",
+      "name": "L17-Fábrica de Cólageno-VX #Podcast-Dayana",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "revision",
+      "assignee": "Dayana Caicedo",
+      "url": "https://app.clickup.com/t/1an4hvw7quh"
+    },
+    {
+      "ts": "2026-11-30T17:01:12.349804+00:00",
+      "task_id": "1an4hvw61n4",
+      "name": "L16-Rellenos Líneas de Marioneta-VX #VSL Autoridad-Cristian",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "revision",
+      "assignee": "Cristian Echeverri",
+      "url": "https://app.clickup.com/t/1an4hvw61n4"
+    },
+    {
+      "ts": "2026-11-30T17:01:12.349804+00:00",
+      "task_id": "869fpgwnc",
+      "name": "L15-Menopausia-ITER1-VX #Autoridad-Cristian",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "revision",
+      "assignee": "Cristian Echeverri",
+      "url": "https://app.clickup.com/t/869fpgwnc"
+    },
+    {
+      "ts": "2026-11-30T17:01:12.349804+00:00",
+      "task_id": "1an4hvw7w1y",
+      "name": "Concepto Propio - #2 - tu crema cara no sirve - CsGonzalo-VX",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "aprobado",
+      "assignee": "Gonzalo Flores",
+      "url": "https://app.clickup.com/t/1an4hvw7w1y"
+    },
+    {
+      "ts": "2026-11-30T17:01:12.349804+00:00",
+      "task_id": "869fptwrb",
+      "name": "Banner BlackFriday",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "completado",
+      "assignee": "Olga Vasquez",
+      "url": "https://app.clickup.com/t/869fptwrb"
     }
   ],
   "stats": {
-    "total_tasks_in_snapshot": 1458,
-    "total_completed": 1132,
-    "total_completed_with_dates": 1132,
-    "total_completed_with_done": 1132,
-    "total_currently_assigned": 117,
-    "total_transitions_logged": 476,
+    "total_tasks_in_snapshot": 1463,
+    "total_completed": 1133,
+    "total_completed_with_dates": 1133,
+    "total_completed_with_done": 1133,
+    "total_currently_assigned": 124,
+    "total_transitions_logged": 483,
     "total_editors": 33
   }
 }

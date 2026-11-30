@@ -1,6 +1,28 @@
 {
-  "timestamp": "2026-11-29T14:19:43.899607",
+  "timestamp": "2026-11-30T17:00:38.717862",
   "tasks": {
+    "1an4hvw7zh4": {
+      "name": "TOF-L74-Drama Ascensor Corea-Leonidas-CSDavid",
+      "status": "assigned",
+      "assignee": "Leonidas",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "url": "https://app.clickup.com/t/1an4hvw7zh4",
+      "date_created": "2026-11-30T09:21:49.704000+00:00",
+      "date_updated": "2026-11-30T09:22:12.914000+00:00",
+      "date_done": null
+    },
+    "1an4hvw7zh3": {
+      "name": "TOF-L74-Drama Ascensor Corea-Gonzalo-CSDavid",
+      "status": "assigned",
+      "assignee": "Gonzalo Flores",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "url": "https://app.clickup.com/t/1an4hvw7zh3",
+      "date_created": "2026-11-30T09:21:48.604000+00:00",
+      "date_updated": "2026-11-30T09:55:26.186000+00:00",
+      "date_done": null
+    },
     "1an4hvw7v3p": {
       "name": "TOF-L74-C410 Drama Situaciones-Leonidas-CSDavid",
       "status": "en curso",
@@ -25,13 +47,13 @@
     },
     "1an4hvw7v3k": {
       "name": "TOF-L74-C410 Drama Situaciones-Gonzalo-CSDavid",
-      "status": "en curso",
+      "status": "draft",
       "assignee": "Gonzalo Flores",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw7v3k",
       "date_created": "2026-11-27T16:00:28.183000+00:00",
-      "date_updated": "2026-11-28T03:16:23.591000+00:00",
+      "date_updated": "2026-11-30T15:44:07.910000+00:00",
       "date_done": null
     },
     "1an4hvw7v16": {
@@ -69,13 +91,13 @@
     },
     "1an4hvw7tpu": {
       "name": "L74-TOF-Yapper Aniversario #1-Gonzalo-CSDavid",
-      "status": "draft",
+      "status": "en curso",
       "assignee": "Gonzalo Flores",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw7tpu",
       "date_created": "2026-11-27T11:18:53.087000+00:00",
-      "date_updated": "2026-11-28T02:46:04.638000+00:00",
+      "date_updated": "2026-11-30T10:53:27.329000+00:00",
       "date_done": null
     },
     "1an4hvw7rdf": {
@@ -298,17 +320,6 @@
       "date_updated": "2026-11-27T00:04:42.326000+00:00",
       "date_done": null
     },
-    "1an4hvw6mx8": {
-      "name": "GRWM usando Hair BioLabs",
-      "status": "assigned",
-      "assignee": "SIN ASIGNAR",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "url": "https://app.clickup.com/t/1an4hvw6mx8",
-      "date_created": "2026-11-19T09:54:33.545000+00:00",
-      "date_updated": "2026-11-19T09:54:33.545000+00:00",
-      "date_done": null
-    },
     "1an4hvw6kdq": {
       "name": "TOF-L72-C431 Clon El Carné-Ester-CSLeonidas",
       "status": "testado",
@@ -367,7 +378,7 @@
     "1an4hvw67dg": {
       "name": "TOF DRAMA ADS SET HAIR BIOLABS",
       "status": "testado",
-      "assignee": "Ester Vosniuk, Leonidas",
+      "assignee": "Leonidas, Ester Vosniuk",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw67dg",
@@ -10407,6 +10418,28 @@
       "date_updated": "2026-04-13T14:33:40.472000+00:00",
       "date_done": "2026-04-07T10:11:43.843000+00:00"
     },
+    "1an4hvw7zvb": {
+      "name": "TOF-L20-Drama Ascensor Corea-Leonidas-CSDavid",
+      "status": "assigned",
+      "assignee": "Leonidas",
+      "client": "HAIR BIOLABS MX",
+      "list": "Producción USA",
+      "url": "https://app.clickup.com/t/1an4hvw7zvb",
+      "date_created": "2026-11-30T10:03:49.379000+00:00",
+      "date_updated": "2026-11-30T10:04:09.790000+00:00",
+      "date_done": null
+    },
+    "1an4hvw7zv8": {
+      "name": "TOF-L20-Drama Ascensor Corea-Gonzalo-CSDavid",
+      "status": "assigned",
+      "assignee": "Gonzalo Flores",
+      "client": "HAIR BIOLABS MX",
+      "list": "Producción USA",
+      "url": "https://app.clickup.com/t/1an4hvw7zv8",
+      "date_created": "2026-11-30T10:03:48.231000+00:00",
+      "date_updated": "2026-11-30T10:04:08.369000+00:00",
+      "date_done": null
+    },
     "1an4hvw7tr1": {
       "name": "TOF-L20-C48 Yapper #1 Aniversario-Cristian-CSDavid",
       "status": "assigned",
@@ -10486,13 +10519,13 @@
     },
     "1an4hvw7mq6": {
       "name": "TOF-L19-C44 Story telling #1-Yesenia-CSDavid",
-      "status": "assigned",
+      "status": "en curso",
       "assignee": "Yesenia Casas Usuga",
       "client": "HAIR BIOLABS MX",
       "list": "Producción USA",
       "url": "https://app.clickup.com/t/1an4hvw7mq6",
       "date_created": "2026-11-26T09:09:37.078000+00:00",
-      "date_updated": "2026-11-26T09:11:36.763000+00:00",
+      "date_updated": "2026-11-30T13:20:56.382000+00:00",
       "date_done": null
     },
     "1an4hvw7mph": {
@@ -11892,16 +11925,38 @@
       "date_updated": "2026-01-08T20:21:26.292000+00:00",
       "date_done": null
     },
+    "1an4hvw805c": {
+      "name": "L18-Puerta Cerrada-VX #VSL B-Roll-Cristian",
+      "status": "assigned",
+      "assignee": "Cristian Echeverri",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "url": "https://app.clickup.com/t/1an4hvw805c",
+      "date_created": "2026-11-30T10:52:28.491000+00:00",
+      "date_updated": "2026-11-30T10:52:43.206000+00:00",
+      "date_done": null
+    },
+    "1an4hvw805b": {
+      "name": "L18-Entrevista en la calle-VX #Entrevista-Cristian",
+      "status": "assigned",
+      "assignee": "Cristian Echeverri",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "url": "https://app.clickup.com/t/1an4hvw805b",
+      "date_created": "2026-11-30T10:51:59.661000+00:00",
+      "date_updated": "2026-11-30T10:52:41.164000+00:00",
+      "date_done": null
+    },
     "1an4hvw7w1y": {
       "name": "Concepto Propio - #2 - tu crema cara no sirve - CsGonzalo-VX",
-      "status": "draft",
+      "status": "approved",
       "assignee": "Gonzalo Flores",
       "client": "Lyssoderma",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw7w1y",
       "date_created": "2026-11-28T00:00:09.214000+00:00",
-      "date_updated": "2026-11-28T00:00:39.445000+00:00",
-      "date_done": null
+      "date_updated": "2026-11-30T16:49:21.938000+00:00",
+      "date_done": "2026-11-30T16:49:21.938000+00:00"
     },
     "1an4hvw7qxf": {
       "name": "L18-C21-ITER2-Banner-VX #B-Roll-Dayana",
@@ -11916,24 +11971,24 @@
     },
     "1an4hvw7qx9": {
       "name": "L18-BOFU-STATICS-BFCM-B-VX-Alejandra",
-      "status": "approved",
+      "status": "testado",
       "assignee": "SIN ASIGNAR",
       "client": "Lyssoderma",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw7qx9",
       "date_created": "2026-11-26T19:21:56.830000+00:00",
-      "date_updated": "2026-11-26T19:24:52.734000+00:00",
+      "date_updated": "2026-11-30T14:58:21.111000+00:00",
       "date_done": "2026-11-26T19:21:56.830000+00:00"
     },
     "1an4hvw7quh": {
       "name": "L17-Fábrica de Cólageno-VX #Podcast-Dayana",
-      "status": "draft",
+      "status": "revision",
       "assignee": "Dayana Caicedo",
       "client": "Lyssoderma",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw7quh",
       "date_created": "2026-11-26T18:57:16.901000+00:00",
-      "date_updated": "2026-11-28T04:07:27.449000+00:00",
+      "date_updated": "2026-11-30T12:02:32.957000+00:00",
       "date_done": null
     },
     "1an4hvw7que": {
@@ -12455,13 +12510,13 @@
     },
     "1an4hvw61n4": {
       "name": "L16-Rellenos Líneas de Marioneta-VX #VSL Autoridad-Cristian",
-      "status": "draft",
+      "status": "revision",
       "assignee": "Cristian Echeverri",
       "client": "Lyssoderma",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw61n4",
       "date_created": "2026-11-16T11:05:34.831000+00:00",
-      "date_updated": "2026-11-23T08:50:19.293000+00:00",
+      "date_updated": "2026-11-30T11:56:16.525000+00:00",
       "date_done": null
     },
     "869fpyp5v": {
@@ -12488,13 +12543,13 @@
     },
     "869fptwrb": {
       "name": "Banner BlackFriday",
-      "status": "approved",
+      "status": "testado",
       "assignee": "Olga Vasquez",
       "client": "Lyssoderma",
       "list": "Producción",
       "url": "https://app.clickup.com/t/869fptwrb",
       "date_created": "2026-11-11T21:59:01.911000+00:00",
-      "date_updated": "2026-11-24T17:54:10.868000+00:00",
+      "date_updated": "2026-11-30T14:57:48.568000+00:00",
       "date_done": "2026-11-23T11:54:38.531000+00:00"
     },
     "869fptwbu": {
@@ -12510,13 +12565,13 @@
     },
     "869fpgwnc": {
       "name": "L15-Menopausia-ITER1-VX #Autoridad-Cristian",
-      "status": "draft",
+      "status": "revision",
       "assignee": "Cristian Echeverri",
       "client": "Lyssoderma",
       "list": "Producción",
       "url": "https://app.clickup.com/t/869fpgwnc",
       "date_created": "2026-11-09T16:44:09.579000+00:00",
-      "date_updated": "2026-11-18T15:38:25.657000+00:00",
+      "date_updated": "2026-11-30T11:19:11.402000+00:00",
       "date_done": null
     },
     "869fpgwmw": {
@@ -14837,29 +14892,29 @@
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/1an4hvw77vx",
       "date_created": "2026-11-23T16:06:57.118000+00:00",
-      "date_updated": "2026-11-26T06:59:20.198000+00:00",
+      "date_updated": "2026-11-30T14:48:37.738000+00:00",
       "date_done": null
     },
     "1an4hvw77vv": {
       "name": "TOF-LYM-C04 Lo Que Le Pasa Al Cuerpo",
-      "status": "en proceso",
+      "status": "borrador",
       "assignee": "Daniel Meneses (Daniel Meneses), Leonidas",
       "client": "ZENDI",
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/1an4hvw77vv",
       "date_created": "2026-11-23T16:06:55.144000+00:00",
-      "date_updated": "2026-11-26T05:21:14.569000+00:00",
+      "date_updated": "2026-11-30T05:02:33.034000+00:00",
       "date_done": null
     },
     "1an4hvw77vu": {
       "name": "TOF-LYM-C03 El Veterano-Daniel-CSLeonidas",
-      "status": "en proceso",
+      "status": "borrador",
       "assignee": "Leonidas, Daniel Meneses (Daniel Meneses)",
       "client": "ZENDI",
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/1an4hvw77vu",
       "date_created": "2026-11-23T16:06:53.699000+00:00",
-      "date_updated": "2026-11-26T06:59:19.260000+00:00",
+      "date_updated": "2026-11-30T03:48:15.261000+00:00",
       "date_done": null
     },
     "1an4hvw77vr": {
