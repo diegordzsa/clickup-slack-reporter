@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T23:57:27.247151+00:00",
-  "snapshot_timestamp": "2026-12-01T23:57:08.616571",
+  "generated_at": "2026-12-02T05:48:26.382593+00:00",
+  "snapshot_timestamp": "2026-12-02T05:48:06.661683",
   "editors": [
     "Alejandra Ramirez",
     "Andres Parias",
@@ -56,6 +56,58 @@
     "Tareas"
   ],
   "completed_tasks": [
+    {
+      "task_id": "1an4hvw87cm",
+      "name": "TOF-L74 Corto El Atasco Sérum-IA-CSLeonidas",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "assignees": [
+        "Leonidas"
+      ],
+      "date_created": "2026-12-01T14:01:06.772000+00:00",
+      "date_done": "2026-12-01T14:05:10.026000+00:00",
+      "lead_time_hours": 0.07,
+      "url": "https://app.clickup.com/t/1an4hvw87cm"
+    },
+    {
+      "task_id": "1an4hvw854z",
+      "name": "TOF-L74 Reel Toy Desagüe Sérum-IA-CSLeonidas",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "assignees": [
+        "Leonidas"
+      ],
+      "date_created": "2026-12-01T09:09:26.137000+00:00",
+      "date_done": "2026-12-01T14:05:13.053000+00:00",
+      "lead_time_hours": 4.93,
+      "url": "https://app.clickup.com/t/1an4hvw854z"
+    },
+    {
+      "task_id": "1an4hvw84az",
+      "name": "TOF-L74 Reel Pizarra Sérum-IA-CSLeonidas",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "assignees": [
+        "Leonidas"
+      ],
+      "date_created": "2026-12-01T05:40:00.263000+00:00",
+      "date_done": "2026-12-01T14:05:16.550000+00:00",
+      "lead_time_hours": 8.42,
+      "url": "https://app.clickup.com/t/1an4hvw84az"
+    },
+    {
+      "task_id": "1an4hvw849e",
+      "name": "TOF-L74 Explicativo Sérum-IA-CSLeonidas",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "assignees": [
+        "Leonidas"
+      ],
+      "date_created": "2026-12-01T04:40:49.286000+00:00",
+      "date_done": "2026-12-01T14:05:23.408000+00:00",
+      "lead_time_hours": 9.41,
+      "url": "https://app.clickup.com/t/1an4hvw849e"
+    },
     {
       "task_id": "1an4hvw7v3p",
       "name": "TOF-L74-C410 Drama Situaciones-Leonidas-CSDavid",
@@ -11894,6 +11946,58 @@
       "url": "https://app.clickup.com/t/1an4hvw77wc"
     },
     {
+      "task_id": "1an4hvw77wb",
+      "name": "MOF-L19-C04 Ranking Dermatóloga Precios-IA-CSLeonidas",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "assignees": [
+        "Leonidas"
+      ],
+      "date_created": "2026-11-23T16:08:32.169000+00:00",
+      "date_done": "2026-12-01T05:06:31.028000+00:00",
+      "lead_time_hours": 180.97,
+      "url": "https://app.clickup.com/t/1an4hvw77wb"
+    },
+    {
+      "task_id": "1an4hvw77wa",
+      "name": "MOF-L19-C03 Ranking Arrugas de Fumadora-IA-CSLeonidas",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "assignees": [
+        "Leonidas"
+      ],
+      "date_created": "2026-11-23T16:08:31.085000+00:00",
+      "date_done": "2026-12-01T05:43:42.540000+00:00",
+      "lead_time_hours": 181.59,
+      "url": "https://app.clickup.com/t/1an4hvw77wa"
+    },
+    {
+      "task_id": "1an4hvw77w9",
+      "name": "TOF-L19-C02 Sorprendí a mi Marido-IA-CSLeonidas",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "assignees": [
+        "Leonidas"
+      ],
+      "date_created": "2026-11-23T16:08:29.975000+00:00",
+      "date_done": "2026-12-01T05:06:30.054000+00:00",
+      "lead_time_hours": 180.97,
+      "url": "https://app.clickup.com/t/1an4hvw77w9"
+    },
+    {
+      "task_id": "1an4hvw77w8",
+      "name": "TOF-L19-C01 Nueva Mujer de mi Ex-IA-CSLeonidas",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "assignees": [
+        "Leonidas"
+      ],
+      "date_created": "2026-11-23T16:08:28.813000+00:00",
+      "date_done": "2026-12-01T05:43:41.397000+00:00",
+      "lead_time_hours": 181.59,
+      "url": "https://app.clickup.com/t/1an4hvw77w8"
+    },
+    {
       "task_id": "1an4hvw76z9",
       "name": "L18-Pizarra Almacén BFCM-VX #Oferta",
       "client": "Lyssoderma",
@@ -15137,84 +15241,6 @@
   ],
   "currently_assigned": [
     {
-      "task_id": "1an4hvw886x",
-      "name": "TOF-L74-Caída Españoles Muñecos-Gonzalo-CSDavid",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "category": "asignado",
-      "status": "assigned",
-      "assignees": [
-        "Gonzalo Flores"
-      ],
-      "date_created": "2026-12-01T15:51:01.659000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw886x"
-    },
-    {
-      "task_id": "1an4hvw87cm",
-      "name": "TOF-L74 Corto El Atasco Sérum-IA-CSLeonidas",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "category": "aprobado",
-      "status": "aprobado",
-      "assignees": [
-        "Leonidas"
-      ],
-      "date_created": "2026-12-01T14:01:06.772000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw87cm"
-    },
-    {
-      "task_id": "1an4hvw856j",
-      "name": "TOF-L74-Caída Españoles 3D-Gonzalo-CSDavid",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "category": "asignado",
-      "status": "assigned",
-      "assignees": [
-        "Gonzalo Flores"
-      ],
-      "date_created": "2026-12-01T09:19:24.453000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw856j"
-    },
-    {
-      "task_id": "1an4hvw854z",
-      "name": "TOF-L74 Reel Toy Desagüe Sérum-IA-CSLeonidas",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "category": "aprobado",
-      "status": "aprobado",
-      "assignees": [
-        "Leonidas"
-      ],
-      "date_created": "2026-12-01T09:09:26.137000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw854z"
-    },
-    {
-      "task_id": "1an4hvw84az",
-      "name": "TOF-L74 Reel Pizarra Sérum-IA-CSLeonidas",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "category": "aprobado",
-      "status": "aprobado",
-      "assignees": [
-        "Leonidas"
-      ],
-      "date_created": "2026-12-01T05:40:00.263000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw84az"
-    },
-    {
-      "task_id": "1an4hvw849e",
-      "name": "TOF-L74 Explicativo Sérum-IA-CSLeonidas",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "category": "aprobado",
-      "status": "aprobado",
-      "assignees": [
-        "Leonidas"
-      ],
-      "date_created": "2026-12-01T04:40:49.286000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw849e"
-    },
-    {
       "task_id": "1an4hvw7zh4",
       "name": "TOF-L74-Drama Ascensor Corea-Leonidas-CSDavid",
       "client": "HAIR BIOLABS",
@@ -15232,8 +15258,8 @@
       "name": "TOF-L74-Drama Ascensor Corea-Gonzalo-CSDavid",
       "client": "HAIR BIOLABS",
       "list": "Producción",
-      "category": "asignado",
-      "status": "assigned",
+      "category": "en_curso",
+      "status": "en curso",
       "assignees": [
         "Gonzalo Flores"
       ],
@@ -15265,19 +15291,6 @@
       ],
       "date_created": "2026-11-27T15:35:01.901000+00:00",
       "url": "https://app.clickup.com/t/1an4hvw7v16"
-    },
-    {
-      "task_id": "1an4hvw7v15",
-      "name": "L74-TOF-C409 Yapper Peluquera-Gonzalo-CSDavid",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "category": "en_curso",
-      "status": "en curso",
-      "assignees": [
-        "Gonzalo Flores"
-      ],
-      "date_created": "2026-11-27T15:35:00.735000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw7v15"
     },
     {
       "task_id": "1an4hvw7tpv",
@@ -15427,8 +15440,8 @@
       "name": "TOF-L20-Drama Ascensor Corea-Gonzalo-CSDavid",
       "client": "HAIR BIOLABS MX",
       "list": "Producción USA",
-      "category": "asignado",
-      "status": "assigned",
+      "category": "en_curso",
+      "status": "en curso",
       "assignees": [
         "Gonzalo Flores"
       ],
@@ -15616,58 +15629,6 @@
       ],
       "date_created": "2026-11-23T17:46:53.879000+00:00",
       "url": "https://app.clickup.com/t/1an4hvw7890"
-    },
-    {
-      "task_id": "1an4hvw77wb",
-      "name": "MOF-L19-C04 Ranking Dermatóloga Precios-IA-CSLeonidas",
-      "client": "Lyssoderma",
-      "list": "Producción",
-      "category": "aprobado",
-      "status": "approved",
-      "assignees": [
-        "Leonidas"
-      ],
-      "date_created": "2026-11-23T16:08:32.169000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw77wb"
-    },
-    {
-      "task_id": "1an4hvw77wa",
-      "name": "MOF-L19-C03 Ranking Arrugas de Fumadora-IA-CSLeonidas",
-      "client": "Lyssoderma",
-      "list": "Producción",
-      "category": "aprobado",
-      "status": "approved",
-      "assignees": [
-        "Leonidas"
-      ],
-      "date_created": "2026-11-23T16:08:31.085000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw77wa"
-    },
-    {
-      "task_id": "1an4hvw77w9",
-      "name": "TOF-L19-C02 Sorprendí a mi Marido-IA-CSLeonidas",
-      "client": "Lyssoderma",
-      "list": "Producción",
-      "category": "aprobado",
-      "status": "approved",
-      "assignees": [
-        "Leonidas"
-      ],
-      "date_created": "2026-11-23T16:08:29.975000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw77w9"
-    },
-    {
-      "task_id": "1an4hvw77w8",
-      "name": "TOF-L19-C01 Nueva Mujer de mi Ex-IA-CSLeonidas",
-      "client": "Lyssoderma",
-      "list": "Producción",
-      "category": "aprobado",
-      "status": "approved",
-      "assignees": [
-        "Leonidas"
-      ],
-      "date_created": "2026-11-23T16:08:28.813000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw77w8"
     },
     {
       "task_id": "1an4hvw61n4",
@@ -21101,15 +21062,115 @@
       "category": "completado",
       "assignee": "Jimay Montiel",
       "url": "https://app.clickup.com/t/1an4hvw77vy"
+    },
+    {
+      "ts": "2026-12-02T05:48:26.202892+00:00",
+      "task_id": "1an4hvw7zh3",
+      "name": "TOF-L74-Drama Ascensor Corea-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "en_curso",
+      "assignee": "Gonzalo Flores",
+      "url": "https://app.clickup.com/t/1an4hvw7zh3"
+    },
+    {
+      "ts": "2026-12-02T05:48:26.202892+00:00",
+      "task_id": "1an4hvw7zv8",
+      "name": "TOF-L20-Drama Ascensor Corea-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS MX",
+      "list": "Producción USA",
+      "category": "en_curso",
+      "assignee": "Gonzalo Flores",
+      "url": "https://app.clickup.com/t/1an4hvw7zv8"
+    },
+    {
+      "ts": "2026-12-02T05:48:26.202892+00:00",
+      "task_id": "1an4hvw87cm",
+      "name": "TOF-L74 Corto El Atasco Sérum-IA-CSLeonidas",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "completado",
+      "assignee": "Leonidas",
+      "url": "https://app.clickup.com/t/1an4hvw87cm"
+    },
+    {
+      "ts": "2026-12-02T05:48:26.202892+00:00",
+      "task_id": "1an4hvw854z",
+      "name": "TOF-L74 Reel Toy Desagüe Sérum-IA-CSLeonidas",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "completado",
+      "assignee": "Leonidas",
+      "url": "https://app.clickup.com/t/1an4hvw854z"
+    },
+    {
+      "ts": "2026-12-02T05:48:26.202892+00:00",
+      "task_id": "1an4hvw84az",
+      "name": "TOF-L74 Reel Pizarra Sérum-IA-CSLeonidas",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "completado",
+      "assignee": "Leonidas",
+      "url": "https://app.clickup.com/t/1an4hvw84az"
+    },
+    {
+      "ts": "2026-12-02T05:48:26.202892+00:00",
+      "task_id": "1an4hvw849e",
+      "name": "TOF-L74 Explicativo Sérum-IA-CSLeonidas",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "completado",
+      "assignee": "Leonidas",
+      "url": "https://app.clickup.com/t/1an4hvw849e"
+    },
+    {
+      "ts": "2026-12-02T05:48:26.202892+00:00",
+      "task_id": "1an4hvw77wb",
+      "name": "MOF-L19-C04 Ranking Dermatóloga Precios-IA-CSLeonidas",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "completado",
+      "assignee": "Leonidas",
+      "url": "https://app.clickup.com/t/1an4hvw77wb"
+    },
+    {
+      "ts": "2026-12-02T05:48:26.202892+00:00",
+      "task_id": "1an4hvw77wa",
+      "name": "MOF-L19-C03 Ranking Arrugas de Fumadora-IA-CSLeonidas",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "completado",
+      "assignee": "Leonidas",
+      "url": "https://app.clickup.com/t/1an4hvw77wa"
+    },
+    {
+      "ts": "2026-12-02T05:48:26.202892+00:00",
+      "task_id": "1an4hvw77w9",
+      "name": "TOF-L19-C02 Sorprendí a mi Marido-IA-CSLeonidas",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "completado",
+      "assignee": "Leonidas",
+      "url": "https://app.clickup.com/t/1an4hvw77w9"
+    },
+    {
+      "ts": "2026-12-02T05:48:26.202892+00:00",
+      "task_id": "1an4hvw77w8",
+      "name": "TOF-L19-C01 Nueva Mujer de mi Ex-IA-CSLeonidas",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "completado",
+      "assignee": "Leonidas",
+      "url": "https://app.clickup.com/t/1an4hvw77w8"
     }
   ],
   "stats": {
     "total_tasks_in_snapshot": 1478,
-    "total_completed": 1157,
-    "total_completed_with_dates": 1157,
-    "total_completed_with_done": 1157,
-    "total_currently_assigned": 117,
-    "total_transitions_logged": 443,
+    "total_completed": 1165,
+    "total_completed_with_dates": 1165,
+    "total_completed_with_done": 1165,
+    "total_currently_assigned": 106,
+    "total_transitions_logged": 453,
     "total_editors": 33
   }
 }
