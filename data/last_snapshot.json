@@ -1,16 +1,115 @@
 {
-  "timestamp": "2026-12-02T05:48:06.661683",
+  "timestamp": "2026-12-03T05:07:40.486110",
   "tasks": {
+    "1an4hvw8fkb": {
+      "name": "Concepto Propio - #12-VIDEOcodigo con fotos -CsGonzalo",
+      "status": "draft",
+      "assignee": "Gonzalo Flores",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "url": "https://app.clickup.com/t/1an4hvw8fkb",
+      "date_created": "2026-12-03T02:56:10.424000+00:00",
+      "date_updated": "2026-12-03T02:56:10.451000+00:00",
+      "date_done": null
+    },
+    "1an4hvw8ewc": {
+      "name": "Concepto Propio - #11-PIZARRA -CsGonzalo",
+      "status": "draft",
+      "assignee": "Gonzalo Flores",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "url": "https://app.clickup.com/t/1an4hvw8ewc",
+      "date_created": "2026-12-02T17:51:23.311000+00:00",
+      "date_updated": "2026-12-02T17:51:49.805000+00:00",
+      "date_done": null
+    },
+    "1an4hvw8evh": {
+      "name": "Concepto Propio - #10-3D CABELLOS-VX -CsGonzalo",
+      "status": "draft",
+      "assignee": "SIN ASIGNAR",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "url": "https://app.clickup.com/t/1an4hvw8evh",
+      "date_created": "2026-12-02T17:40:40.411000+00:00",
+      "date_updated": "2026-12-02T17:44:43.484000+00:00",
+      "date_done": null
+    },
+    "1an4hvw8eb4": {
+      "name": "Prueba Erick #6 AGA Hombre-Erick-CSDavid",
+      "status": "assigned",
+      "assignee": "Erick Morales",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "url": "https://app.clickup.com/t/1an4hvw8eb4",
+      "date_created": "2026-12-02T15:42:35.670000+00:00",
+      "date_updated": "2026-12-02T15:43:09.991000+00:00",
+      "date_done": null
+    },
+    "1an4hvw8eb3": {
+      "name": "Prueba Erick #5 AGA Mujer-Erick-CSDavid",
+      "status": "assigned",
+      "assignee": "Erick Morales",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "url": "https://app.clickup.com/t/1an4hvw8eb3",
+      "date_created": "2026-12-02T15:42:34.360000+00:00",
+      "date_updated": "2026-12-02T15:43:09.031000+00:00",
+      "date_done": null
+    },
+    "1an4hvw8eb2": {
+      "name": "Prueba Erick #4 IA Educacional Españoles-Erick-CSDavid",
+      "status": "assigned",
+      "assignee": "Erick Morales",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "url": "https://app.clickup.com/t/1an4hvw8eb2",
+      "date_created": "2026-12-02T15:42:33.079000+00:00",
+      "date_updated": "2026-12-02T15:43:08.167000+00:00",
+      "date_done": null
+    },
+    "1an4hvw8eb1": {
+      "name": "Prueba Erick #3 Peluquera Mujer-Erick-CSDavid",
+      "status": "assigned",
+      "assignee": "Erick Morales",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "url": "https://app.clickup.com/t/1an4hvw8eb1",
+      "date_created": "2026-12-02T15:42:31.637000+00:00",
+      "date_updated": "2026-12-02T15:43:07.300000+00:00",
+      "date_done": null
+    },
+    "1an4hvw8eb0": {
+      "name": "Prueba Erick #2 Storytelling Hombre-Erick-CSDavid",
+      "status": "assigned",
+      "assignee": "Erick Morales",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "url": "https://app.clickup.com/t/1an4hvw8eb0",
+      "date_created": "2026-12-02T15:42:30.275000+00:00",
+      "date_updated": "2026-12-02T15:43:06.413000+00:00",
+      "date_done": null
+    },
+    "1an4hvw8eaz": {
+      "name": "Prueba Erick #1 Storytelling Mujer-Erick-CSDavid",
+      "status": "assigned",
+      "assignee": "Erick Morales",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "url": "https://app.clickup.com/t/1an4hvw8eaz",
+      "date_created": "2026-12-02T15:42:28.955000+00:00",
+      "date_updated": "2026-12-02T15:43:05.411000+00:00",
+      "date_done": null
+    },
     "1an4hvw886x": {
       "name": "TOF-L74-Caída Españoles Muñecos-Gonzalo-CSDavid",
-      "status": "draft",
+      "status": "aprobado",
       "assignee": "Gonzalo Flores",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw886x",
       "date_created": "2026-12-01T15:51:01.659000+00:00",
-      "date_updated": "2026-12-02T04:21:08.133000+00:00",
-      "date_done": null
+      "date_updated": "2026-12-02T09:20:21.258000+00:00",
+      "date_done": "2026-12-02T09:20:08.741000+00:00"
     },
     "1an4hvw87cm": {
       "name": "TOF-L74 Corto El Atasco Sérum-IA-CSLeonidas",
@@ -31,7 +130,7 @@
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw856j",
       "date_created": "2026-12-01T09:19:24.453000+00:00",
-      "date_updated": "2026-12-02T04:02:15.033000+00:00",
+      "date_updated": "2026-12-03T02:17:39.390000+00:00",
       "date_done": null
     },
     "1an4hvw854z": {
@@ -69,24 +168,24 @@
     },
     "1an4hvw830y": {
       "name": "BOF-PROMO 50% CW-VX-Alejandra-CSDavid",
-      "status": "draft",
+      "status": "aprobado",
       "assignee": "Alejandra Ramirez",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw830y",
       "date_created": "2026-11-30T17:14:55.528000+00:00",
-      "date_updated": "2026-11-30T17:15:11.945000+00:00",
-      "date_done": null
+      "date_updated": "2026-12-02T08:55:43.408000+00:00",
+      "date_done": "2026-12-02T08:55:25.555000+00:00"
     },
     "1an4hvw7zh4": {
       "name": "TOF-L74-Drama Ascensor Corea-Leonidas-CSDavid",
-      "status": "assigned",
+      "status": "en curso",
       "assignee": "Leonidas",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw7zh4",
       "date_created": "2026-11-30T09:21:49.704000+00:00",
-      "date_updated": "2026-11-30T09:22:12.914000+00:00",
+      "date_updated": "2026-12-02T17:55:15.618000+00:00",
       "date_done": null
     },
     "1an4hvw7zh3": {
@@ -124,13 +223,13 @@
     },
     "1an4hvw7v3k": {
       "name": "TOF-L74-C410 Drama Situaciones-Gonzalo-CSDavid",
-      "status": "draft",
+      "status": "en curso",
       "assignee": "Gonzalo Flores",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw7v3k",
       "date_created": "2026-11-27T16:00:28.183000+00:00",
-      "date_updated": "2026-11-30T15:44:07.910000+00:00",
+      "date_updated": "2026-12-03T02:28:47.711000+00:00",
       "date_done": null
     },
     "1an4hvw7v16": {
@@ -168,25 +267,25 @@
     },
     "1an4hvw7tpu": {
       "name": "L74-TOF-Yapper Aniversario #1-Gonzalo-CSDavid",
-      "status": "draft",
+      "status": "aprobado",
       "assignee": "Gonzalo Flores",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw7tpu",
       "date_created": "2026-11-27T11:18:53.087000+00:00",
-      "date_updated": "2026-11-30T23:41:53.461000+00:00",
-      "date_done": null
+      "date_updated": "2026-12-02T09:12:03.122000+00:00",
+      "date_done": "2026-12-02T09:11:53.481000+00:00"
     },
     "1an4hvw7rdf": {
       "name": "Concepto Propio - #9-Futi novela -CsGonzalo",
-      "status": "draft",
+      "status": "aprobado",
       "assignee": "SIN ASIGNAR",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw7rdf",
       "date_created": "2026-11-27T04:08:57.052000+00:00",
-      "date_updated": "2026-11-27T13:13:44.999000+00:00",
-      "date_done": null
+      "date_updated": "2026-12-02T09:20:58.032000+00:00",
+      "date_done": "2026-12-02T09:20:49.923000+00:00"
     },
     "1an4hvw7k2e": {
       "name": "TOF-L72-C429 Clon La barra-Ester-CSLeonidas",
@@ -366,14 +465,14 @@
     },
     "1an4hvw6yrx": {
       "name": "BOF-PROMO PACK CW-VX-Alejandra-CSAlejandra",
-      "status": "draft",
+      "status": "testado",
       "assignee": "Alejandra Ramirez",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw6yrx",
       "date_created": "2026-11-20T22:59:59.916000+00:00",
-      "date_updated": "2026-11-30T17:39:32.972000+00:00",
-      "date_done": null
+      "date_updated": "2026-12-02T08:55:04.170000+00:00",
+      "date_done": "2026-12-02T08:55:04.170000+00:00"
     },
     "1an4hvw6w1d": {
       "name": "BOF-L72-C411 BF Etiquetadora ITER 1-Gonzalo-CSDavid",
@@ -823,7 +922,7 @@
       "list": "Producción",
       "url": "https://app.clickup.com/t/869fnuy1u",
       "date_created": "2026-11-04T08:15:20.614000+00:00",
-      "date_updated": "2026-11-26T01:40:04.731000+00:00",
+      "date_updated": "2026-12-03T03:16:01.432000+00:00",
       "date_done": null
     },
     "869fnn4ej": {
@@ -9353,13 +9452,13 @@
     },
     "1an4hvw88x8": {
       "name": "Producto microneedling",
-      "status": "asignado",
+      "status": "en progreso",
       "assignee": "Alejandra Ramirez",
       "client": "HAIR BIOLABS",
       "list": "Diseño Gráfico",
       "url": "https://app.clickup.com/t/1an4hvw88x8",
       "date_created": "2026-12-01T18:26:34.987000+00:00",
-      "date_updated": "2026-12-01T18:45:48.959000+00:00",
+      "date_updated": "2026-12-03T03:27:11.403000+00:00",
       "date_done": null
     },
     "1an4hvw77ak": {
@@ -10508,13 +10607,13 @@
     },
     "1an4hvw7zvb": {
       "name": "TOF-L20-Drama Ascensor Corea-Leonidas-CSDavid",
-      "status": "assigned",
+      "status": "en curso",
       "assignee": "Leonidas",
       "client": "HAIR BIOLABS MX",
       "list": "Producción USA",
       "url": "https://app.clickup.com/t/1an4hvw7zvb",
       "date_created": "2026-11-30T10:03:49.379000+00:00",
-      "date_updated": "2026-11-30T10:04:09.790000+00:00",
+      "date_updated": "2026-12-02T17:55:24.653000+00:00",
       "date_done": null
     },
     "1an4hvw7zv8": {
@@ -10541,13 +10640,13 @@
     },
     "1an4hvw7tr0": {
       "name": "TOF-L20-C48 Yapper #1 Aniversario-Yesenia-CSDavid",
-      "status": "en curso",
+      "status": "draft",
       "assignee": "Yesenia Casas Usuga",
       "client": "HAIR BIOLABS MX",
       "list": "Producción USA",
       "url": "https://app.clickup.com/t/1an4hvw7tr0",
       "date_created": "2026-11-27T11:28:10.841000+00:00",
-      "date_updated": "2026-12-01T15:31:00.836000+00:00",
+      "date_updated": "2026-12-02T19:05:20.257000+00:00",
       "date_done": null
     },
     "1an4hvw7tqz": {
@@ -10585,13 +10684,13 @@
     },
     "1an4hvw7mrv": {
       "name": "TOF-L19-C45 AGA Hombre-Yesenia-CSDavid",
-      "status": "assigned",
+      "status": "en curso",
       "assignee": "Yesenia Casas Usuga",
       "client": "HAIR BIOLABS MX",
       "list": "Producción USA",
       "url": "https://app.clickup.com/t/1an4hvw7mrv",
       "date_created": "2026-11-26T09:23:18.988000+00:00",
-      "date_updated": "2026-11-26T09:23:44.257000+00:00",
+      "date_updated": "2026-12-02T19:06:31.142000+00:00",
       "date_done": null
     },
     "1an4hvw7mrt": {
@@ -10921,7 +11020,7 @@
       "list": "Producción USA",
       "url": "https://app.clickup.com/t/869fgqttk",
       "date_created": "2026-10-13T17:29:41.161000+00:00",
-      "date_updated": "2026-11-16T22:30:13.546000+00:00",
+      "date_updated": "2026-12-02T17:56:36.007000+00:00",
       "date_done": null
     },
     "869fdxmg1": {
@@ -12012,6 +12111,17 @@
       "date_created": "2026-01-08T15:52:24.811000+00:00",
       "date_updated": "2026-01-08T20:21:26.292000+00:00",
       "date_done": null
+    },
+    "1an4hvw8fm2": {
+      "name": "Reel Pizarra Nadie Abre-IA-CSLeonidas",
+      "status": "approved",
+      "assignee": "SIN ASIGNAR",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "url": "https://app.clickup.com/t/1an4hvw8fm2",
+      "date_created": "2026-12-03T04:36:48.998000+00:00",
+      "date_updated": "2026-12-03T05:02:03.246000+00:00",
+      "date_done": "2026-12-03T04:51:52.955000+00:00"
     },
     "1an4hvw805c": {
       "name": "L18-Puerta Cerrada-VX #VSL B-Roll-Cristian",
@@ -14081,6 +14191,39 @@
       "date_updated": "2026-11-17T11:18:00.306000+00:00",
       "date_done": "2026-06-03T06:05:31.586000+00:00"
     },
+    "1an4hvw89w8": {
+      "name": "BOF-L19-C08 Código CYBER-IA-CSLeonidas",
+      "status": "approved",
+      "assignee": "Leonidas",
+      "client": "Lyssoderma",
+      "list": "Producción (LATAM)",
+      "url": "https://app.clickup.com/t/1an4hvw89w8",
+      "date_created": "2026-12-02T08:07:14.732000+00:00",
+      "date_updated": "2026-12-02T08:08:17.851000+00:00",
+      "date_done": "2026-12-01T20:38:43.159000+00:00"
+    },
+    "1an4hvw89w7": {
+      "name": "BOF-L19-C09 Palé Almacén 8s-IA-CSLeonidas",
+      "status": "approved",
+      "assignee": "Leonidas",
+      "client": "Lyssoderma",
+      "list": "Producción (LATAM)",
+      "url": "https://app.clickup.com/t/1an4hvw89w7",
+      "date_created": "2026-12-02T08:07:14.078000+00:00",
+      "date_updated": "2026-12-02T08:08:16.831000+00:00",
+      "date_done": "2026-12-01T20:38:43.159000+00:00"
+    },
+    "1an4hvw89w6": {
+      "name": "BOF-L19-C06 Dijiste que No-IA-CSLeonidas",
+      "status": "approved",
+      "assignee": "Leonidas",
+      "client": "Lyssoderma",
+      "list": "Producción (LATAM)",
+      "url": "https://app.clickup.com/t/1an4hvw89w6",
+      "date_created": "2026-12-02T08:07:13.264000+00:00",
+      "date_updated": "2026-12-02T08:08:18.933000+00:00",
+      "date_done": "2026-12-01T20:38:43.159000+00:00"
+    },
     "1an4hvw86wk": {
       "name": "MOF-L19-C03 Ranking Arrugas de Fumadora-IA-CSLeonidas",
       "status": "approved",
@@ -14939,6 +15082,39 @@
       "date_updated": "2026-06-25T10:16:18.809000+00:00",
       "date_done": "2026-03-31T09:01:47.527000+00:00"
     },
+    "1an4hvw8fm1": {
+      "name": "Reel Toy Aquaparque Del Estómago-IA-CSLeonidas",
+      "status": "asignado",
+      "assignee": "Leonidas",
+      "client": "ZENDI",
+      "list": "Producción ZENDI",
+      "url": "https://app.clickup.com/t/1an4hvw8fm1",
+      "date_created": "2026-12-03T04:32:43.969000+00:00",
+      "date_updated": "2026-12-03T04:32:53.512000+00:00",
+      "date_done": null
+    },
+    "1an4hvw8fkj": {
+      "name": "Reel Corto El Refri Descompuesto-IA-CSLeonidas",
+      "status": "asignado",
+      "assignee": "Leonidas",
+      "client": "ZENDI",
+      "list": "Producción ZENDI",
+      "url": "https://app.clickup.com/t/1an4hvw8fkj",
+      "date_created": "2026-12-03T02:59:47.072000+00:00",
+      "date_updated": "2026-12-03T02:59:54.621000+00:00",
+      "date_done": null
+    },
+    "1an4hvw8fg4": {
+      "name": "Reel Pizarra Es La Misma Berberina-IA-CSLeonidas",
+      "status": "asignado",
+      "assignee": "Leonidas",
+      "client": "ZENDI",
+      "list": "Producción ZENDI",
+      "url": "https://app.clickup.com/t/1an4hvw8fg4",
+      "date_created": "2026-12-02T23:47:35.267000+00:00",
+      "date_updated": "2026-12-02T23:47:47.277000+00:00",
+      "date_done": null
+    },
     "1an4hvw77w7": {
       "name": "BOF-UVO-C02 Inyección-IA-CSLeonidas",
       "status": "lanzado-hecho",
@@ -14997,7 +15173,7 @@
     "1an4hvw77w2": {
       "name": "MOF-UVO-C05 Fundador Fábrica-Jimay-CSLeonidas",
       "status": "lanzado-hecho",
-      "assignee": "Jimay Montiel, Leonidas",
+      "assignee": "Leonidas, Jimay Montiel",
       "client": "ZENDI",
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/1an4hvw77w2",
@@ -15019,7 +15195,7 @@
     "1an4hvw77w0": {
       "name": "MOF-UVO-C03 Pixar Digestión-Jimay-CSLeonidas",
       "status": "lanzado-hecho",
-      "assignee": "Leonidas, Jimay Montiel",
+      "assignee": "Jimay Montiel, Leonidas",
       "client": "ZENDI",
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/1an4hvw77w0",
@@ -15030,7 +15206,7 @@
     "1an4hvw77vz": {
       "name": "MOF-UVO-C02 Anime Por Dentro-Jimay-CSLeonidas",
       "status": "lanzado-hecho",
-      "assignee": "Jimay Montiel, Leonidas",
+      "assignee": "Leonidas, Jimay Montiel",
       "client": "ZENDI",
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/1an4hvw77vz",
@@ -15051,19 +15227,19 @@
     },
     "1an4hvw77vx": {
       "name": "TOF-LYM-C05 Gimnasio-Daniel-CSLeonidas",
-      "status": "en proceso",
+      "status": "borrador",
       "assignee": "Leonidas, Daniel Meneses (Daniel Meneses)",
       "client": "ZENDI",
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/1an4hvw77vx",
       "date_created": "2026-11-23T16:06:57.118000+00:00",
-      "date_updated": "2026-12-01T16:52:43.891000+00:00",
+      "date_updated": "2026-12-02T14:00:23.908000+00:00",
       "date_done": null
     },
     "1an4hvw77vv": {
       "name": "TOF-LYM-C04 Lo Que Le Pasa Al Cuerpo",
       "status": "borrador",
-      "assignee": "Daniel Meneses (Daniel Meneses), Leonidas",
+      "assignee": "Leonidas, Daniel Meneses (Daniel Meneses)",
       "client": "ZENDI",
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/1an4hvw77vv",
@@ -15084,13 +15260,13 @@
     },
     "1an4hvw77vr": {
       "name": "TOF-LYM-C02 Sargento Barbacoa-Daniel-CSLeonidas",
-      "status": "lanzar",
+      "status": "lanzado-hecho",
       "assignee": "Leonidas, Daniel Meneses (Daniel Meneses)",
       "client": "ZENDI",
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/1an4hvw77vr",
       "date_created": "2026-11-23T16:06:51.273000+00:00",
-      "date_updated": "2026-12-01T17:08:49.542000+00:00",
+      "date_updated": "2026-12-03T01:24:25.981000+00:00",
       "date_done": "2026-12-01T17:08:49.542000+00:00"
     },
     "1an4hvw77vq": {
