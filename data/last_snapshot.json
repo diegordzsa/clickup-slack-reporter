@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T14:26:38.270003",
+  "timestamp": "2026-12-06T14:28:32.775914",
   "tasks": {
     "1an4hvw8qv7": {
       "name": "BOF-Jingle Navidad-Dayana-CSAlejandra",
@@ -91,24 +91,24 @@
     },
     "1an4hvw8mtv": {
       "name": "BOF-Regalar por Navidad-Gonzalo-CSDavid",
-      "status": "assigned",
+      "status": "draft",
       "assignee": "Gonzalo Flores",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw8mtv",
       "date_created": "2026-12-04T08:23:55.019000+00:00",
-      "date_updated": "2026-12-04T08:24:06.710000+00:00",
+      "date_updated": "2026-12-06T13:49:19.899000+00:00",
       "date_done": null
     },
     "1an4hvw8mtb": {
       "name": "BOF-Promo Marido-Gonzalo-CSDavid",
-      "status": "assigned",
+      "status": "draft",
       "assignee": "Gonzalo Flores",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw8mtb",
       "date_created": "2026-12-04T08:19:35.872000+00:00",
-      "date_updated": "2026-12-04T08:19:53.179000+00:00",
+      "date_updated": "2026-12-06T11:18:07.245000+00:00",
       "date_done": null
     },
     "1an4hvw8mr5": {
@@ -344,13 +344,13 @@
     },
     "1an4hvw7zh4": {
       "name": "TOF-L74-Drama Ascensor Corea-Leonidas-CSDavid",
-      "status": "en curso",
+      "status": "draft",
       "assignee": "Leonidas",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw7zh4",
       "date_created": "2026-11-30T09:21:49.704000+00:00",
-      "date_updated": "2026-12-02T17:55:15.618000+00:00",
+      "date_updated": "2026-12-05T19:25:14.223000+00:00",
       "date_done": null
     },
     "1an4hvw7zh3": {

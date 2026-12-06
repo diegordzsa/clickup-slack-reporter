@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T14:26:57.112217+00:00",
-  "snapshot_timestamp": "2026-12-05T14:26:38.270003",
+  "generated_at": "2026-12-06T14:28:49.310490+00:00",
+  "snapshot_timestamp": "2026-12-06T14:28:32.775914",
   "editors": [
     "Alejandra Ramirez",
     "Andres Parias",
@@ -15385,32 +15385,6 @@
       "url": "https://app.clickup.com/t/1an4hvw8mve"
     },
     {
-      "task_id": "1an4hvw8mtv",
-      "name": "BOF-Regalar por Navidad-Gonzalo-CSDavid",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "category": "asignado",
-      "status": "assigned",
-      "assignees": [
-        "Gonzalo Flores"
-      ],
-      "date_created": "2026-12-04T08:23:55.019000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw8mtv"
-    },
-    {
-      "task_id": "1an4hvw8mtb",
-      "name": "BOF-Promo Marido-Gonzalo-CSDavid",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "category": "asignado",
-      "status": "assigned",
-      "assignees": [
-        "Gonzalo Flores"
-      ],
-      "date_created": "2026-12-04T08:19:35.872000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw8mtb"
-    },
-    {
       "task_id": "1an4hvw8mr5",
       "name": "BOF-Regalo Papá Noel-Gonzalo-CSDavid",
       "client": "HAIR BIOLABS",
@@ -15552,19 +15526,6 @@
       ],
       "date_created": "2026-11-30T17:14:55.528000+00:00",
       "url": "https://app.clickup.com/t/1an4hvw830y"
-    },
-    {
-      "task_id": "1an4hvw7zh4",
-      "name": "TOF-L74-Drama Ascensor Corea-Leonidas-CSDavid",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "category": "en_curso",
-      "status": "en curso",
-      "assignees": [
-        "Leonidas"
-      ],
-      "date_created": "2026-11-30T09:21:49.704000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw7zh4"
     },
     {
       "task_id": "1an4hvw7zh3",
@@ -21976,7 +21937,7 @@
     "total_completed": 1170,
     "total_completed_with_dates": 1170,
     "total_completed_with_done": 1170,
-    "total_currently_assigned": 143,
+    "total_currently_assigned": 140,
     "total_transitions_logged": 479,
     "total_editors": 33
   }
