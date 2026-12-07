@@ -72,7 +72,6 @@ META_EDITOR_ALIASES = {
     "jimay":       "Jimay Montiel",
     "laura":       "Laura Becerra",
     "felipe":      "Felipe",
-    "erick":       "Erick Morales",
 }
 
 # Regla de David: en la cuenta principal (HAIR_BIO_01) las imagenes que no

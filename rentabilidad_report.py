@@ -26,12 +26,13 @@ Uso:
     python rentabilidad_report.py --mes 2026-11 --vista-previa
 """
 import argparse
+import os
 import sys
 from collections import defaultdict
 from datetime import date, datetime, timedelta, timezone
 
-from config import (GASTO_MIN_USD, IMAGENES_SIN_EDITOR, META_CUENTAS_IMAGENES, META_NO_APLICA,
-                    ROAS_MIN_RENTABLE, normalize_editor)
+from config import (GASTO_MIN_USD, IMAGENES_SIN_EDITOR, META_CUENTAS_IMAGENES, META_EDITOR_ALIASES,
+                    META_NO_APLICA, ROAS_MIN_RENTABLE, normalize_editor)
 from clickup_client import get_tasks_from_list
 from cost_report import PagosError, SIMBOLOS_MONEDA, load_pagos
 from meta_client import MetaError, anuncios_lanzados, clasificar, formatos, resolver_editor
@@ -152,7 +153,7 @@ def resumir(anuncios, pagos):
         else:
             roas = d["ventas"] / d["gasto"] if d["gasto"] else 0.0
             sin_gasto = sum(1 for g in d["conceptos"].values() if g < GASTO_MIN_USD)
-            if not p:
+            if not p and pagos:
                 # Sin coste cargado (p. ej. ya no esta en el equipo): no se
                 # juzga, solo sale en una nota.
                 estado, motivo = "sin coste", None
@@ -273,7 +274,13 @@ def main():
     print(f"Periodo: lanzados {desde} a {hasta}, datos hasta {corte}")
 
     try:
-        moneda, pagos = load_pagos()
+        if os.getenv("EDITOR_PAGOS", "").strip():
+            moneda, pagos = load_pagos()
+        else:
+            # Sin sueldos el veredicto (ROAS y gasto) sigue valiendo: se
+            # evalua a todos y la columna de coste sale vacia.
+            moneda, pagos = None, {}
+            print("Aviso: EDITOR_PAGOS vacio; el reporte sale sin costes.")
         print(f"Editores con pago cargado: {len(pagos)}")
         anuncios = anuncios_lanzados(desde, hasta, corte)
     except (PagosError, MetaError) as e:
@@ -282,7 +289,7 @@ def main():
             send_alert("Reporte de rentabilidad (Meta) no se pudo generar", str(e))
         sys.exit(1)
 
-    nombres = [p["nombre"] for p in pagos.values()]
+    nombres = [p["nombre"] for p in pagos.values()] or sorted(set(META_EDITOR_ALIASES.values()))
     for a in anuncios:
         clasificar(a, nombres)
     try:
@@ -302,6 +309,10 @@ def main():
         print(f"Nombres no reconocidos (anadir a META_EDITOR_ALIASES): {dict(sin['candidatos'])}")
 
     blocks = build_blocks(filas, sin, moneda, titulo, desde, hasta, corte, semanas)
+    if not pagos:
+        blocks.insert(-1, {"type": "section", "text": {"type": "mrkdwn", "text":
+            ":warning: *Sin sueldos cargados:* la columna de coste sale vacía. "
+            "El veredicto (ROAS y gasto) no depende del coste."}})
     if args.vista_previa:
         print("\n" + "=" * 60 + "\nVISTA PREVIA (no se envio a Slack)\n" + "=" * 60 + "\n")
         _print_preview(blocks)
