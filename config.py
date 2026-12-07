@@ -37,6 +37,57 @@ EXCLUDED_LISTS = ["ideas creativas"]
 SLACK_WEBHOOK_URL = os.getenv("SLACK_WEBHOOK_URL")
 
 # ---------------------------------------------------------------------------
+# Meta Ads (reporte de rentabilidad por editor)
+# ---------------------------------------------------------------------------
+# Token con permiso ads_read (mejor de System User, no caduca) y las cuentas
+# publicitarias separadas por coma ("act_123,act_456"). Solo en secrets/.env:
+# el repo es publico.
+META_ACCESS_TOKEN = os.getenv("META_ACCESS_TOKEN")
+META_AD_ACCOUNTS = [a.strip() for a in os.getenv("META_AD_ACCOUNTS", "").split(",") if a.strip()]
+META_API_VERSION = os.getenv("META_API_VERSION", "v24.0")
+
+# Regla de Alberto (dic-2026): un editor no es rentable si el ROAS de sus
+# anuncios esta por debajo de 1,2 o si sus conceptos no gastan.
+ROAS_MIN_RENTABLE = 1.2
+# Por debajo de esto (USD, gasto de todos sus conceptos del periodo) se
+# considera que "no gasta": Meta no les da trafico. Mismo corte que David
+# usa por concepto en su reporte de hit rate.
+GASTO_MIN_USD = 150
+
+# Nombre que aparece en Meta ("-Gonzalo-CSDavid") -> nombre en EDITOR_PAGOS /
+# panel. Se compara normalizado (sin acentos ni mayusculas). Si un editor no
+# esta aqui, se intenta por nombre de pila contra EDITOR_PAGOS.
+META_EDITOR_ALIASES = {
+    "alejandra":   "Alejandra Ramirez",
+    "gonzalo":     "Gonzalo Flores",
+    "gonzalo f.":  "Gonzalo Flores",
+    "gonzalo f":   "Gonzalo Flores",
+    "cristian":    "Cristian Echeverri",
+    "dayana":      "Dayana Caicedo",
+    "yesenia":     "Yesenia Casas Usuga",
+    "daniel":      "Daniel Meneses",
+    "ester":       "Ester Vosniuk",
+    "leonidas":    "Leonidas",
+    "olga":        "Olga Vasquez",
+    "jimay":       "Jimay Montiel",
+    "laura":       "Laura Becerra",
+    "felipe":      "Felipe",
+    "erick":       "Erick Morales",
+}
+
+# Regla de David: en la cuenta principal (HAIR_BIO_01) las imagenes que no
+# dicen editor son de Alejandra. En hair 2 no (los estaticos son de Leonidas).
+# Cuentas donde aplica: META_CUENTAS_IMAGENES (coma); por defecto la primera
+# de META_AD_ACCOUNTS.
+IMAGENES_SIN_EDITOR = "Alejandra Ramirez"
+META_CUENTAS_IMAGENES = [a.strip() for a in os.getenv("META_CUENTAS_IMAGENES", "").split(",") if a.strip()] \
+    or META_AD_ACCOUNTS[:1]
+
+# Cobran pero su trabajo no son anuncios de Meta (CRO / landings): en el
+# reporte salen como "no aplica" en vez de "no rentable".
+META_NO_APLICA = {"Juan Daniel", "Milagros"}
+
+# ---------------------------------------------------------------------------
 # Sistema de categorias de status
 # ---------------------------------------------------------------------------
 # Cobertura de los 6 mapeos enviados:
