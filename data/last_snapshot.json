@@ -1,6 +1,127 @@
 {
-  "timestamp": "2026-12-06T14:28:32.775914",
+  "timestamp": "2026-12-07T17:08:03.563273",
   "tasks": {
+    "1an4hvw8vfe": {
+      "name": "BOF-Despido por Oferta Cepillo masajeador-Gonzalo-CSDavid",
+      "status": "assigned",
+      "assignee": "Gonzalo Flores",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "url": "https://app.clickup.com/t/1an4hvw8vfe",
+      "date_created": "2026-12-07T08:12:09.684000+00:00",
+      "date_updated": "2026-12-07T08:13:09.980000+00:00",
+      "date_done": null
+    },
+    "1an4hvw8vfd": {
+      "name": "BOF-Despido por Oferta Dermarroller-Gonzalo-CSDavid",
+      "status": "assigned",
+      "assignee": "Gonzalo Flores",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "url": "https://app.clickup.com/t/1an4hvw8vfd",
+      "date_created": "2026-12-07T08:12:08.469000+00:00",
+      "date_updated": "2026-12-07T08:13:08.762000+00:00",
+      "date_done": null
+    },
+    "1an4hvw8vfc": {
+      "name": "BOF-Regalar por Navidad Cepillo masajeador-Gonzalo-CSDavid",
+      "status": "assigned",
+      "assignee": "Gonzalo Flores",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "url": "https://app.clickup.com/t/1an4hvw8vfc",
+      "date_created": "2026-12-07T08:12:07.199000+00:00",
+      "date_updated": "2026-12-07T08:13:07.339000+00:00",
+      "date_done": null
+    },
+    "1an4hvw8vfb": {
+      "name": "BOF-Regalar por Navidad Dermarroller-Gonzalo-CSDavid",
+      "status": "assigned",
+      "assignee": "Gonzalo Flores",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "url": "https://app.clickup.com/t/1an4hvw8vfb",
+      "date_created": "2026-12-07T08:12:05.957000+00:00",
+      "date_updated": "2026-12-07T08:13:06.293000+00:00",
+      "date_done": null
+    },
+    "1an4hvw8vfa": {
+      "name": "BOF-Promo Marido Cepillo masajeador-Gonzalo-CSDavid",
+      "status": "assigned",
+      "assignee": "Gonzalo Flores",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "url": "https://app.clickup.com/t/1an4hvw8vfa",
+      "date_created": "2026-12-07T08:12:04.568000+00:00",
+      "date_updated": "2026-12-07T08:13:05.216000+00:00",
+      "date_done": null
+    },
+    "1an4hvw8vf9": {
+      "name": "BOF-Promo Marido Dermarroller-Gonzalo-CSDavid",
+      "status": "assigned",
+      "assignee": "Gonzalo Flores",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "url": "https://app.clickup.com/t/1an4hvw8vf9",
+      "date_created": "2026-12-07T08:12:03.580000+00:00",
+      "date_updated": "2026-12-07T08:12:39.303000+00:00",
+      "date_done": null
+    },
+    "1an4hvw8vf8": {
+      "name": "BOF-Regalo Papá Noel Cepillo masajeador-Gonzalo-CSDavid",
+      "status": "assigned",
+      "assignee": "Gonzalo Flores",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "url": "https://app.clickup.com/t/1an4hvw8vf8",
+      "date_created": "2026-12-07T08:12:02.159000+00:00",
+      "date_updated": "2026-12-07T08:12:38.390000+00:00",
+      "date_done": null
+    },
+    "1an4hvw8vf6": {
+      "name": "BOF-Regalo Papá Noel Dermarroller-Gonzalo-CSDavid",
+      "status": "assigned",
+      "assignee": "Gonzalo Flores",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "url": "https://app.clickup.com/t/1an4hvw8vf6",
+      "date_created": "2026-12-07T08:12:00.899000+00:00",
+      "date_updated": "2026-12-07T08:12:37.324000+00:00",
+      "date_done": null
+    },
+    "1an4hvw8vf4": {
+      "name": "BOF-Navidad Mentira Cepillo masajeador-Gonzalo-CSDavid",
+      "status": "assigned",
+      "assignee": "Gonzalo Flores",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "url": "https://app.clickup.com/t/1an4hvw8vf4",
+      "date_created": "2026-12-07T08:11:59.898000+00:00",
+      "date_updated": "2026-12-07T08:12:36.371000+00:00",
+      "date_done": null
+    },
+    "1an4hvw8vf2": {
+      "name": "BOF-Navidad Mentira Dermarroller-Gonzalo-CSDavid",
+      "status": "assigned",
+      "assignee": "Gonzalo Flores",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "url": "https://app.clickup.com/t/1an4hvw8vf2",
+      "date_created": "2026-12-07T08:11:58.574000+00:00",
+      "date_updated": "2026-12-07T08:12:35.195000+00:00",
+      "date_done": null
+    },
+    "1an4hvw8ukq": {
+      "name": "Concepto propio 13- En mi mejor momento-CsGonzalo",
+      "status": "draft",
+      "assignee": "Gonzalo Flores",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "url": "https://app.clickup.com/t/1an4hvw8ukq",
+      "date_created": "2026-12-07T00:34:05.509000+00:00",
+      "date_updated": "2026-12-07T00:34:17.663000+00:00",
+      "date_done": null
+    },
     "1an4hvw8qv7": {
       "name": "BOF-Jingle Navidad-Dayana-CSAlejandra",
       "status": "assigned",
@@ -9,7 +130,7 @@
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw8qv7",
       "date_created": "2026-12-04T23:24:09.996000+00:00",
-      "date_updated": "2026-12-04T23:24:09.996000+00:00",
+      "date_updated": "2026-12-07T16:34:51.620000+00:00",
       "date_done": null
     },
     "1an4hvw8qfb": {
@@ -58,13 +179,13 @@
     },
     "1an4hvw8mvg": {
       "name": "BOF-Despido por Oferta-Gonzalo-CSDavid",
-      "status": "draft",
+      "status": "revisión",
       "assignee": "Gonzalo Flores",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw8mvg",
       "date_created": "2026-12-04T08:32:24.022000+00:00",
-      "date_updated": "2026-12-04T22:29:21.310000+00:00",
+      "date_updated": "2026-12-07T08:30:53.306000+00:00",
       "date_done": null
     },
     "1an4hvw8mvf": {
@@ -91,35 +212,35 @@
     },
     "1an4hvw8mtv": {
       "name": "BOF-Regalar por Navidad-Gonzalo-CSDavid",
-      "status": "draft",
+      "status": "revisión",
       "assignee": "Gonzalo Flores",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw8mtv",
       "date_created": "2026-12-04T08:23:55.019000+00:00",
-      "date_updated": "2026-12-06T13:49:19.899000+00:00",
+      "date_updated": "2026-12-07T08:32:28.787000+00:00",
       "date_done": null
     },
     "1an4hvw8mtb": {
       "name": "BOF-Promo Marido-Gonzalo-CSDavid",
-      "status": "draft",
+      "status": "revisión",
       "assignee": "Gonzalo Flores",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw8mtb",
       "date_created": "2026-12-04T08:19:35.872000+00:00",
-      "date_updated": "2026-12-06T11:18:07.245000+00:00",
+      "date_updated": "2026-12-07T08:34:12.476000+00:00",
       "date_done": null
     },
     "1an4hvw8mr5": {
       "name": "BOF-Regalo Papá Noel-Gonzalo-CSDavid",
-      "status": "assigned",
+      "status": "revisión",
       "assignee": "Gonzalo Flores",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw8mr5",
       "date_created": "2026-12-04T08:17:03.413000+00:00",
-      "date_updated": "2026-12-04T08:17:20.079000+00:00",
+      "date_updated": "2026-12-07T08:37:05.402000+00:00",
       "date_done": null
     },
     "1an4hvw8mr4": {
@@ -135,13 +256,13 @@
     },
     "1an4hvw8mm1": {
       "name": "BOF-Navidad Mentira-Gonzalo-CSDavid",
-      "status": "assigned",
+      "status": "draft",
       "assignee": "Gonzalo Flores",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw8mm1",
       "date_created": "2026-12-04T07:59:42.460000+00:00",
-      "date_updated": "2026-12-04T20:52:42.510000+00:00",
+      "date_updated": "2026-12-06T23:48:41.003000+00:00",
       "date_done": null
     },
     "1an4hvw8mm0": {
@@ -245,25 +366,25 @@
     },
     "1an4hvw8eb0": {
       "name": "Prueba Erick #2 Storytelling Hombre-Erick-CSDavid",
-      "status": "draft",
+      "status": "revisión",
       "assignee": "Erick Morales",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw8eb0",
       "date_created": "2026-12-02T15:42:30.275000+00:00",
-      "date_updated": "2026-12-04T00:08:37.676000+00:00",
+      "date_updated": "2026-12-07T08:19:58.773000+00:00",
       "date_done": null
     },
     "1an4hvw8eaz": {
       "name": "Prueba Erick #1 Storytelling Mujer-Erick-CSDavid",
-      "status": "draft",
+      "status": "aprobado",
       "assignee": "Erick Morales",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw8eaz",
       "date_created": "2026-12-02T15:42:28.955000+00:00",
-      "date_updated": "2026-12-05T06:53:55.712000+00:00",
-      "date_done": null
+      "date_updated": "2026-12-07T08:22:52.607000+00:00",
+      "date_done": "2026-12-07T08:22:41.697000+00:00"
     },
     "1an4hvw886x": {
       "name": "TOF-L74-Caída Españoles Muñecos-Gonzalo-CSDavid",
@@ -10770,6 +10891,61 @@
       "date_updated": "2026-04-13T14:33:40.472000+00:00",
       "date_done": "2026-04-07T10:11:43.843000+00:00"
     },
+    "1an4hvw8vzr": {
+      "name": "BOF-Despido por Oferta-Gonzalo-CSDavid",
+      "status": "assigned",
+      "assignee": "Gonzalo Flores",
+      "client": "HAIR BIOLABS MX",
+      "list": "Producción USA",
+      "url": "https://app.clickup.com/t/1an4hvw8vzr",
+      "date_created": "2026-12-07T09:20:26.200000+00:00",
+      "date_updated": "2026-12-07T09:20:55.446000+00:00",
+      "date_done": null
+    },
+    "1an4hvw8vzp": {
+      "name": "BOF-Regalar por Navidad-Gonzalo-CSDavid",
+      "status": "assigned",
+      "assignee": "Gonzalo Flores",
+      "client": "HAIR BIOLABS MX",
+      "list": "Producción USA",
+      "url": "https://app.clickup.com/t/1an4hvw8vzp",
+      "date_created": "2026-12-07T09:20:24.991000+00:00",
+      "date_updated": "2026-12-07T09:20:54.506000+00:00",
+      "date_done": null
+    },
+    "1an4hvw8vzm": {
+      "name": "BOF-Promo Marido-Gonzalo-CSDavid",
+      "status": "assigned",
+      "assignee": "Gonzalo Flores",
+      "client": "HAIR BIOLABS MX",
+      "list": "Producción USA",
+      "url": "https://app.clickup.com/t/1an4hvw8vzm",
+      "date_created": "2026-12-07T09:20:23.003000+00:00",
+      "date_updated": "2026-12-07T09:20:53.473000+00:00",
+      "date_done": null
+    },
+    "1an4hvw8vzk": {
+      "name": "BOF-Regalo Papá Noel-Gonzalo-CSDavid",
+      "status": "assigned",
+      "assignee": "Gonzalo Flores",
+      "client": "HAIR BIOLABS MX",
+      "list": "Producción USA",
+      "url": "https://app.clickup.com/t/1an4hvw8vzk",
+      "date_created": "2026-12-07T09:20:21.129000+00:00",
+      "date_updated": "2026-12-07T09:20:52.504000+00:00",
+      "date_done": null
+    },
+    "1an4hvw8vzj": {
+      "name": "BOF-Navidad Mentira-Gonzalo-CSDavid",
+      "status": "en curso",
+      "assignee": "Gonzalo Flores",
+      "client": "HAIR BIOLABS MX",
+      "list": "Producción USA",
+      "url": "https://app.clickup.com/t/1an4hvw8vzj",
+      "date_created": "2026-12-07T09:20:19.924000+00:00",
+      "date_updated": "2026-12-07T14:28:16.826000+00:00",
+      "date_done": null
+    },
     "1an4hvw8gnc": {
       "name": "TOF-L20-C48 Dra Caso Paciente-Cristian-CSDavid",
       "status": "assigned",
@@ -12319,6 +12495,17 @@
       "url": "https://app.clickup.com/t/869bpv1w0",
       "date_created": "2026-01-08T15:52:24.811000+00:00",
       "date_updated": "2026-01-08T20:21:26.292000+00:00",
+      "date_done": null
+    },
+    "1an4hvw8u36": {
+      "name": "Concepto Propio - #3 - tu crema cara no sirve - CsGonzalo",
+      "status": "draft",
+      "assignee": "Gonzalo Flores",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "url": "https://app.clickup.com/t/1an4hvw8u36",
+      "date_created": "2026-12-06T14:41:12.816000+00:00",
+      "date_updated": "2026-12-06T14:42:01.122000+00:00",
       "date_done": null
     },
     "1an4hvw8h61": {
@@ -15552,7 +15739,7 @@
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/1an4hvw77vx",
       "date_created": "2026-11-23T16:06:57.118000+00:00",
-      "date_updated": "2026-12-05T05:37:43.414000+00:00",
+      "date_updated": "2026-12-07T14:07:11.317000+00:00",
       "date_done": null
     },
     "1an4hvw77vv": {

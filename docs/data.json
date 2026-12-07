@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T14:28:49.310490+00:00",
-  "snapshot_timestamp": "2026-12-06T14:28:32.775914",
+  "generated_at": "2026-12-07T17:08:23.205672+00:00",
+  "snapshot_timestamp": "2026-12-07T17:08:03.563273",
   "editors": [
     "Alejandra Ramirez",
     "Andres Parias",
@@ -15307,6 +15307,136 @@
   ],
   "currently_assigned": [
     {
+      "task_id": "1an4hvw8vfe",
+      "name": "BOF-Despido por Oferta Cepillo masajeador-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "asignado",
+      "status": "assigned",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-12-07T08:12:09.684000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw8vfe"
+    },
+    {
+      "task_id": "1an4hvw8vfd",
+      "name": "BOF-Despido por Oferta Dermarroller-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "asignado",
+      "status": "assigned",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-12-07T08:12:08.469000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw8vfd"
+    },
+    {
+      "task_id": "1an4hvw8vfc",
+      "name": "BOF-Regalar por Navidad Cepillo masajeador-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "asignado",
+      "status": "assigned",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-12-07T08:12:07.199000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw8vfc"
+    },
+    {
+      "task_id": "1an4hvw8vfb",
+      "name": "BOF-Regalar por Navidad Dermarroller-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "asignado",
+      "status": "assigned",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-12-07T08:12:05.957000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw8vfb"
+    },
+    {
+      "task_id": "1an4hvw8vfa",
+      "name": "BOF-Promo Marido Cepillo masajeador-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "asignado",
+      "status": "assigned",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-12-07T08:12:04.568000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw8vfa"
+    },
+    {
+      "task_id": "1an4hvw8vf9",
+      "name": "BOF-Promo Marido Dermarroller-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "asignado",
+      "status": "assigned",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-12-07T08:12:03.580000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw8vf9"
+    },
+    {
+      "task_id": "1an4hvw8vf8",
+      "name": "BOF-Regalo Papá Noel Cepillo masajeador-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "asignado",
+      "status": "assigned",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-12-07T08:12:02.159000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw8vf8"
+    },
+    {
+      "task_id": "1an4hvw8vf6",
+      "name": "BOF-Regalo Papá Noel Dermarroller-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "asignado",
+      "status": "assigned",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-12-07T08:12:00.899000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw8vf6"
+    },
+    {
+      "task_id": "1an4hvw8vf4",
+      "name": "BOF-Navidad Mentira Cepillo masajeador-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "asignado",
+      "status": "assigned",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-12-07T08:11:59.898000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw8vf4"
+    },
+    {
+      "task_id": "1an4hvw8vf2",
+      "name": "BOF-Navidad Mentira Dermarroller-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "asignado",
+      "status": "assigned",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-12-07T08:11:58.574000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw8vf2"
+    },
+    {
       "task_id": "1an4hvw8qfb",
       "name": "BOF-(Regalo) Promo Navidad-Alejandra-CSdavid",
       "client": "HAIR BIOLABS",
@@ -15359,6 +15489,19 @@
       "url": "https://app.clickup.com/t/1an4hvw8qf8"
     },
     {
+      "task_id": "1an4hvw8mvg",
+      "name": "BOF-Despido por Oferta-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "revision",
+      "status": "revisión",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-12-04T08:32:24.022000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw8mvg"
+    },
+    {
       "task_id": "1an4hvw8mvf",
       "name": "BOF-Despido por Oferta-Yesenia-CSDavid",
       "client": "HAIR BIOLABS",
@@ -15385,12 +15528,38 @@
       "url": "https://app.clickup.com/t/1an4hvw8mve"
     },
     {
+      "task_id": "1an4hvw8mtv",
+      "name": "BOF-Regalar por Navidad-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "revision",
+      "status": "revisión",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-12-04T08:23:55.019000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw8mtv"
+    },
+    {
+      "task_id": "1an4hvw8mtb",
+      "name": "BOF-Promo Marido-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "revision",
+      "status": "revisión",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-12-04T08:19:35.872000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw8mtb"
+    },
+    {
       "task_id": "1an4hvw8mr5",
       "name": "BOF-Regalo Papá Noel-Gonzalo-CSDavid",
       "client": "HAIR BIOLABS",
       "list": "Producción",
-      "category": "asignado",
-      "status": "assigned",
+      "category": "revision",
+      "status": "revisión",
       "assignees": [
         "Gonzalo Flores"
       ],
@@ -15409,19 +15578,6 @@
       ],
       "date_created": "2026-12-04T08:17:01.765000+00:00",
       "url": "https://app.clickup.com/t/1an4hvw8mr4"
-    },
-    {
-      "task_id": "1an4hvw8mm1",
-      "name": "BOF-Navidad Mentira-Gonzalo-CSDavid",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "category": "asignado",
-      "status": "assigned",
-      "assignees": [
-        "Gonzalo Flores"
-      ],
-      "date_created": "2026-12-04T07:59:42.460000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw8mm1"
     },
     {
       "task_id": "1an4hvw8mm0",
@@ -15500,6 +15656,32 @@
       ],
       "date_created": "2026-12-02T15:42:31.637000+00:00",
       "url": "https://app.clickup.com/t/1an4hvw8eb1"
+    },
+    {
+      "task_id": "1an4hvw8eb0",
+      "name": "Prueba Erick #2 Storytelling Hombre-Erick-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "revision",
+      "status": "revisión",
+      "assignees": [
+        "Erick Morales"
+      ],
+      "date_created": "2026-12-02T15:42:30.275000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw8eb0"
+    },
+    {
+      "task_id": "1an4hvw8eaz",
+      "name": "Prueba Erick #1 Storytelling Mujer-Erick-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "aprobado",
+      "status": "aprobado",
+      "assignees": [
+        "Erick Morales"
+      ],
+      "date_created": "2026-12-02T15:42:28.955000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw8eaz"
     },
     {
       "task_id": "1an4hvw886x",
@@ -15695,6 +15877,71 @@
       ],
       "date_created": "2026-03-26T19:25:33.528000+00:00",
       "url": "https://app.clickup.com/t/869cnc4fj"
+    },
+    {
+      "task_id": "1an4hvw8vzr",
+      "name": "BOF-Despido por Oferta-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS MX",
+      "list": "Producción USA",
+      "category": "asignado",
+      "status": "assigned",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-12-07T09:20:26.200000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw8vzr"
+    },
+    {
+      "task_id": "1an4hvw8vzp",
+      "name": "BOF-Regalar por Navidad-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS MX",
+      "list": "Producción USA",
+      "category": "asignado",
+      "status": "assigned",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-12-07T09:20:24.991000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw8vzp"
+    },
+    {
+      "task_id": "1an4hvw8vzm",
+      "name": "BOF-Promo Marido-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS MX",
+      "list": "Producción USA",
+      "category": "asignado",
+      "status": "assigned",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-12-07T09:20:23.003000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw8vzm"
+    },
+    {
+      "task_id": "1an4hvw8vzk",
+      "name": "BOF-Regalo Papá Noel-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS MX",
+      "list": "Producción USA",
+      "category": "asignado",
+      "status": "assigned",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-12-07T09:20:21.129000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw8vzk"
+    },
+    {
+      "task_id": "1an4hvw8vzj",
+      "name": "BOF-Navidad Mentira-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS MX",
+      "list": "Producción USA",
+      "category": "en_curso",
+      "status": "en curso",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-12-07T09:20:19.924000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw8vzj"
     },
     {
       "task_id": "1an4hvw8gnc",
@@ -21930,15 +22177,75 @@
       "category": "aprobado",
       "assignee": "Daniel Meneses (daniel Meneses)",
       "url": "https://app.clickup.com/t/1an4hvw77vu"
+    },
+    {
+      "ts": "2026-12-07T17:08:23.055533+00:00",
+      "task_id": "1an4hvw8mvg",
+      "name": "BOF-Despido por Oferta-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "revision",
+      "assignee": "Gonzalo Flores",
+      "url": "https://app.clickup.com/t/1an4hvw8mvg"
+    },
+    {
+      "ts": "2026-12-07T17:08:23.055533+00:00",
+      "task_id": "1an4hvw8mtv",
+      "name": "BOF-Regalar por Navidad-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "revision",
+      "assignee": "Gonzalo Flores",
+      "url": "https://app.clickup.com/t/1an4hvw8mtv"
+    },
+    {
+      "ts": "2026-12-07T17:08:23.055533+00:00",
+      "task_id": "1an4hvw8mtb",
+      "name": "BOF-Promo Marido-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "revision",
+      "assignee": "Gonzalo Flores",
+      "url": "https://app.clickup.com/t/1an4hvw8mtb"
+    },
+    {
+      "ts": "2026-12-07T17:08:23.055533+00:00",
+      "task_id": "1an4hvw8mr5",
+      "name": "BOF-Regalo Papá Noel-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "revision",
+      "assignee": "Gonzalo Flores",
+      "url": "https://app.clickup.com/t/1an4hvw8mr5"
+    },
+    {
+      "ts": "2026-12-07T17:08:23.055533+00:00",
+      "task_id": "1an4hvw8eb0",
+      "name": "Prueba Erick #2 Storytelling Hombre-Erick-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "revision",
+      "assignee": "Erick Morales",
+      "url": "https://app.clickup.com/t/1an4hvw8eb0"
+    },
+    {
+      "ts": "2026-12-07T17:08:23.055533+00:00",
+      "task_id": "1an4hvw8eaz",
+      "name": "Prueba Erick #1 Storytelling Mujer-Erick-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "aprobado",
+      "assignee": "Erick Morales",
+      "url": "https://app.clickup.com/t/1an4hvw8eaz"
     }
   ],
   "stats": {
-    "total_tasks_in_snapshot": 1524,
+    "total_tasks_in_snapshot": 1541,
     "total_completed": 1170,
     "total_completed_with_dates": 1170,
     "total_completed_with_done": 1170,
-    "total_currently_assigned": 140,
-    "total_transitions_logged": 479,
+    "total_currently_assigned": 159,
+    "total_transitions_logged": 485,
     "total_editors": 33
   }
 }
