@@ -1,0 +1,73 @@
+name: Rentabilidad Report (Meta)
+
+on:
+  schedule:
+    # Lunes 7:00 UTC. El script solo envia en semanas ISO pares (= cada 2 semanas).
+    - cron: '0 7 * * 1'
+    # Dia 2 de cada mes 7:00 UTC: reporte del mes anterior.
+    - cron: '0 7 2 * *'
+  workflow_dispatch:  # Permite correr manualmente desde GitHub
+    inputs:
+      mes:
+        description: 'Mes a reportar (AAAA-MM). Vacio = reporte quincenal (ultimas 4 semanas).'
+        required: false
+        default: ''
+
+concurrency:
+  group: rentabilidad-report
+  cancel-in-progress: false
+
+jobs:
+  rentabilidad:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      # Sueldos y datos de Meta viven SOLO en secrets. El repo es publico:
+      # rentabilidad_report.py no imprime montos en este log.
+      - name: Run rentabilidad report
+        env:
+          EDITOR_PAGOS: ${{ secrets.EDITOR_PAGOS }}
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          META_AD_ACCOUNTS: ${{ secrets.META_AD_ACCOUNTS }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          MES: ${{ inputs.mes }}
+          CRON: ${{ github.event.schedule }}
+        run: |
+          if [ -n "$MES" ]; then
+            python rentabilidad_report.py --mes "$MES"
+          elif [ "$CRON" = "0 7 2 * *" ]; then
+            python rentabilidad_report.py --mes anterior
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python rentabilidad_report.py --quincenal --forzar
+          else
+            python rentabilidad_report.py --quincenal
+          fi
+
+      - name: Alertar a Slack si algo fallo
+        if: failure()
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: |
+          if [ -z "$SLACK_WEBHOOK_URL" ]; then
+            echo "Sin SLACK_WEBHOOK_URL: no se puede alertar"
+            exit 0
+          fi
+          RUN_URL="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+          curl -sS -X POST -H 'Content-type: application/json' \
+            --data "{\"text\":\":rotating_light: *Rentabilidad Report FALLO* — $(date -u +%Y-%m-%d\ %H:%M) UTC\nEl reporte de rentabilidad por editor no se envio.\n<${RUN_URL}|Ver el error>\"}" \
+            "$SLACK_WEBHOOK_URL"
