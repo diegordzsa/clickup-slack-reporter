@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T16:49:08.307897+00:00",
-  "snapshot_timestamp": "2026-12-08T16:48:44.997167",
+  "generated_at": "2026-12-09T19:01:40.818750+00:00",
+  "snapshot_timestamp": "2026-12-09T19:01:13.529371",
   "editors": [
     "Alejandra Ramirez",
     "Andres Parias",
@@ -57,6 +57,110 @@
   ],
   "completed_tasks": [
     {
+      "task_id": "1an4hvw8qf8",
+      "name": "MOF-Producto 1-Alejandra-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "assignees": [
+        "Alejandra Ramirez"
+      ],
+      "date_created": "2026-12-04T18:23:10.936000+00:00",
+      "date_done": "2026-12-08T09:20:57.278000+00:00",
+      "lead_time_hours": 86.96,
+      "url": "https://app.clickup.com/t/1an4hvw8qf8"
+    },
+    {
+      "task_id": "1an4hvw8mvg",
+      "name": "BOF-Despido por Oferta-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-12-04T08:32:24.022000+00:00",
+      "date_done": "2026-12-08T09:20:16.053000+00:00",
+      "lead_time_hours": 96.8,
+      "url": "https://app.clickup.com/t/1an4hvw8mvg"
+    },
+    {
+      "task_id": "1an4hvw8mtb",
+      "name": "BOF-Promo Marido-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-12-04T08:19:35.872000+00:00",
+      "date_done": "2026-12-08T09:20:45.921000+00:00",
+      "lead_time_hours": 97.02,
+      "url": "https://app.clickup.com/t/1an4hvw8mtb"
+    },
+    {
+      "task_id": "1an4hvw8mr5",
+      "name": "BOF-Regalo Papá Noel-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-12-04T08:17:03.413000+00:00",
+      "date_done": "2026-12-08T09:19:42.661000+00:00",
+      "lead_time_hours": 97.04,
+      "url": "https://app.clickup.com/t/1an4hvw8mr5"
+    },
+    {
+      "task_id": "1an4hvw8mm1",
+      "name": "BOF-Navidad Mentira-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-12-04T07:59:42.460000+00:00",
+      "date_done": "2026-12-08T09:19:16.826000+00:00",
+      "lead_time_hours": 97.33,
+      "url": "https://app.clickup.com/t/1an4hvw8mm1"
+    },
+    {
+      "task_id": "1an4hvw8ewc",
+      "name": "Concepto Propio - #11-PIZARRA -CsGonzalo",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-12-02T17:51:23.311000+00:00",
+      "date_done": "2026-12-08T09:22:24.824000+00:00",
+      "lead_time_hours": 135.52,
+      "url": "https://app.clickup.com/t/1an4hvw8ewc"
+    },
+    {
+      "task_id": "1an4hvw8eb3",
+      "name": "Prueba Erick #5 AGA Mujer-Erick-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "assignees": [
+        "Erick Morales"
+      ],
+      "date_created": "2026-12-02T15:42:34.360000+00:00",
+      "date_done": "2026-12-08T09:21:33.753000+00:00",
+      "lead_time_hours": 137.65,
+      "url": "https://app.clickup.com/t/1an4hvw8eb3"
+    },
+    {
+      "task_id": "1an4hvw8eaz",
+      "name": "Prueba Erick #1 Storytelling Mujer-Erick-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "assignees": [
+        "Erick Morales"
+      ],
+      "date_created": "2026-12-02T15:42:28.955000+00:00",
+      "date_done": "2026-12-07T08:22:41.697000+00:00",
+      "lead_time_hours": 112.67,
+      "url": "https://app.clickup.com/t/1an4hvw8eaz"
+    },
+    {
       "task_id": "1an4hvw87cm",
       "name": "TOF-L74 Corto El Atasco Sérum-IA-CSLeonidas",
       "client": "HAIR BIOLABS",
@@ -68,6 +172,19 @@
       "date_done": "2026-12-01T14:05:10.026000+00:00",
       "lead_time_hours": 0.07,
       "url": "https://app.clickup.com/t/1an4hvw87cm"
+    },
+    {
+      "task_id": "1an4hvw856j",
+      "name": "TOF-L74-Caída Españoles 3D-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-12-01T09:19:24.453000+00:00",
+      "date_done": "2026-12-08T09:23:13.990000+00:00",
+      "lead_time_hours": 168.06,
+      "url": "https://app.clickup.com/t/1an4hvw856j"
     },
     {
       "task_id": "1an4hvw854z",
@@ -107,6 +224,19 @@
       "date_done": "2026-12-01T14:05:23.408000+00:00",
       "lead_time_hours": 9.41,
       "url": "https://app.clickup.com/t/1an4hvw849e"
+    },
+    {
+      "task_id": "1an4hvw830y",
+      "name": "BOF-PROMO 50% CW-VX-Alejandra-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "assignees": [
+        "Alejandra Ramirez"
+      ],
+      "date_created": "2026-11-30T17:14:55.528000+00:00",
+      "date_done": "2026-12-02T08:55:25.555000+00:00",
+      "lead_time_hours": 39.68,
+      "url": "https://app.clickup.com/t/1an4hvw830y"
     },
     {
       "task_id": "1an4hvw7zh4",
@@ -10369,6 +10499,32 @@
       "url": "https://app.clickup.com/t/1an4hvw6w2f"
     },
     {
+      "task_id": "1an4hvw6fxp",
+      "name": "TOF-L19-C42 Dra AGA-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS MX",
+      "list": "Producción USA",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-11-18T10:48:52.267000+00:00",
+      "date_done": "2026-12-03T09:39:12.547000+00:00",
+      "lead_time_hours": 358.84,
+      "url": "https://app.clickup.com/t/1an4hvw6fxp"
+    },
+    {
+      "task_id": "1an4hvw6fm7",
+      "name": "TOF-L19-C41 Proteger la raíz-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS MX",
+      "list": "Producción USA",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-11-18T10:14:56.631000+00:00",
+      "date_done": "2026-12-03T09:32:59.334000+00:00",
+      "lead_time_hours": 359.3,
+      "url": "https://app.clickup.com/t/1an4hvw6fm7"
+    },
+    {
       "task_id": "1an4hvw65d3",
       "name": "MOF-L19-C40 BFCM-Yesenia-CSDavid",
       "client": "HAIR BIOLABS MX",
@@ -14408,6 +14564,20 @@
       "url": "https://app.clickup.com/t/1an4hvw77vy"
     },
     {
+      "task_id": "1an4hvw77vx",
+      "name": "TOF-LYM-C05 Gimnasio-Daniel-CSLeonidas",
+      "client": "ZENDI",
+      "list": "Producción ZENDI",
+      "assignees": [
+        "Leonidas",
+        "Daniel Meneses (daniel Meneses)"
+      ],
+      "date_created": "2026-11-23T16:06:57.118000+00:00",
+      "date_done": "2026-12-08T14:51:20.854000+00:00",
+      "lead_time_hours": 358.74,
+      "url": "https://app.clickup.com/t/1an4hvw77vx"
+    },
+    {
       "task_id": "1an4hvw77vv",
       "name": "TOF-LYM-C04 Lo Que Le Pasa Al Cuerpo",
       "client": "ZENDI",
@@ -14706,19 +14876,6 @@
       "date_done": "2026-11-19T16:44:38.313000+00:00",
       "lead_time_hours": 135.98,
       "url": "https://app.clickup.com/t/869fq0p82"
-    },
-    {
-      "task_id": "869fq0ny1",
-      "name": "BOF-L72-C01 Trabajadora Bodega-Cristian-CSGil",
-      "client": "ZENDI",
-      "list": "Producción ZENDI",
-      "assignees": [
-        "Cristian Echeverri"
-      ],
-      "date_created": "2026-11-14T00:18:05.979000+00:00",
-      "date_done": "2026-12-08T13:03:43.234000+00:00",
-      "lead_time_hours": 588.76,
-      "url": "https://app.clickup.com/t/869fq0ny1"
     },
     {
       "task_id": "869fq0c2n",
@@ -15605,19 +15762,6 @@
       "url": "https://app.clickup.com/t/1an4hvw8vf8"
     },
     {
-      "task_id": "1an4hvw8vf6",
-      "name": "BOF-Regalo Papá Noel Dermarroller-Gonzalo-CSDavid",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "category": "asignado",
-      "status": "assigned",
-      "assignees": [
-        "Gonzalo Flores"
-      ],
-      "date_created": "2026-12-07T08:12:00.899000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw8vf6"
-    },
-    {
       "task_id": "1an4hvw8vf4",
       "name": "BOF-Navidad Mentira Cepillo masajeador-Gonzalo-CSDavid",
       "client": "HAIR BIOLABS",
@@ -15696,32 +15840,6 @@
       "url": "https://app.clickup.com/t/1an4hvw8qf9"
     },
     {
-      "task_id": "1an4hvw8qf8",
-      "name": "MOF-Producto 1-Alejandra-CSDavid",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "category": "aprobado",
-      "status": "aprobado",
-      "assignees": [
-        "Alejandra Ramirez"
-      ],
-      "date_created": "2026-12-04T18:23:10.936000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw8qf8"
-    },
-    {
-      "task_id": "1an4hvw8mvg",
-      "name": "BOF-Despido por Oferta-Gonzalo-CSDavid",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "category": "aprobado",
-      "status": "aprobado",
-      "assignees": [
-        "Gonzalo Flores"
-      ],
-      "date_created": "2026-12-04T08:32:24.022000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw8mvg"
-    },
-    {
       "task_id": "1an4hvw8mvf",
       "name": "BOF-Despido por Oferta-Yesenia-CSDavid",
       "client": "HAIR BIOLABS",
@@ -15739,8 +15857,8 @@
       "name": "BOF-Despido por Oferta-Cristian-CSDavid",
       "client": "HAIR BIOLABS",
       "list": "Producción",
-      "category": "asignado",
-      "status": "assigned",
+      "category": "en_curso",
+      "status": "en curso",
       "assignees": [
         "Cristian Echeverri"
       ],
@@ -15761,56 +15879,17 @@
       "url": "https://app.clickup.com/t/1an4hvw8mtv"
     },
     {
-      "task_id": "1an4hvw8mtb",
-      "name": "BOF-Promo Marido-Gonzalo-CSDavid",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "category": "aprobado",
-      "status": "aprobado",
-      "assignees": [
-        "Gonzalo Flores"
-      ],
-      "date_created": "2026-12-04T08:19:35.872000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw8mtb"
-    },
-    {
-      "task_id": "1an4hvw8mr5",
-      "name": "BOF-Regalo Papá Noel-Gonzalo-CSDavid",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "category": "aprobado",
-      "status": "aprobado",
-      "assignees": [
-        "Gonzalo Flores"
-      ],
-      "date_created": "2026-12-04T08:17:03.413000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw8mr5"
-    },
-    {
       "task_id": "1an4hvw8mr4",
       "name": "BOF-Regalo Papá Noel-Cristian-CSDavid",
       "client": "HAIR BIOLABS",
       "list": "Producción",
-      "category": "asignado",
-      "status": "assigned",
+      "category": "en_curso",
+      "status": "en curso",
       "assignees": [
         "Cristian Echeverri"
       ],
       "date_created": "2026-12-04T08:17:01.765000+00:00",
       "url": "https://app.clickup.com/t/1an4hvw8mr4"
-    },
-    {
-      "task_id": "1an4hvw8mm1",
-      "name": "BOF-Navidad Mentira-Gonzalo-CSDavid",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "category": "aprobado",
-      "status": "aprobado",
-      "assignees": [
-        "Gonzalo Flores"
-      ],
-      "date_created": "2026-12-04T07:59:42.460000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw8mm1"
     },
     {
       "task_id": "1an4hvw8mm0",
@@ -15830,39 +15909,13 @@
       "name": "BOF-Navidad Mentira-Cristian-CSDavid",
       "client": "HAIR BIOLABS",
       "list": "Producción",
-      "category": "asignado",
-      "status": "assigned",
+      "category": "en_curso",
+      "status": "en curso",
       "assignees": [
         "Cristian Echeverri"
       ],
       "date_created": "2026-12-04T07:59:39.683000+00:00",
       "url": "https://app.clickup.com/t/1an4hvw8mkz"
-    },
-    {
-      "task_id": "1an4hvw8ewc",
-      "name": "Concepto Propio - #11-PIZARRA -CsGonzalo",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "category": "aprobado",
-      "status": "aprobado",
-      "assignees": [
-        "Gonzalo Flores"
-      ],
-      "date_created": "2026-12-02T17:51:23.311000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw8ewc"
-    },
-    {
-      "task_id": "1an4hvw8eb3",
-      "name": "Prueba Erick #5 AGA Mujer-Erick-CSDavid",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "category": "aprobado",
-      "status": "aprobado",
-      "assignees": [
-        "Erick Morales"
-      ],
-      "date_created": "2026-12-02T15:42:34.360000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw8eb3"
     },
     {
       "task_id": "1an4hvw8eb2",
@@ -15904,19 +15957,6 @@
       "url": "https://app.clickup.com/t/1an4hvw8eb0"
     },
     {
-      "task_id": "1an4hvw8eaz",
-      "name": "Prueba Erick #1 Storytelling Mujer-Erick-CSDavid",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "category": "aprobado",
-      "status": "aprobado",
-      "assignees": [
-        "Erick Morales"
-      ],
-      "date_created": "2026-12-02T15:42:28.955000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw8eaz"
-    },
-    {
       "task_id": "1an4hvw886x",
       "name": "TOF-L74-Caída Españoles Muñecos-Gonzalo-CSDavid",
       "client": "HAIR BIOLABS",
@@ -15928,32 +15968,6 @@
       ],
       "date_created": "2026-12-01T15:51:01.659000+00:00",
       "url": "https://app.clickup.com/t/1an4hvw886x"
-    },
-    {
-      "task_id": "1an4hvw856j",
-      "name": "TOF-L74-Caída Españoles 3D-Gonzalo-CSDavid",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "category": "aprobado",
-      "status": "aprobado",
-      "assignees": [
-        "Gonzalo Flores"
-      ],
-      "date_created": "2026-12-01T09:19:24.453000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw856j"
-    },
-    {
-      "task_id": "1an4hvw830y",
-      "name": "BOF-PROMO 50% CW-VX-Alejandra-CSDavid",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "category": "aprobado",
-      "status": "aprobado",
-      "assignees": [
-        "Alejandra Ramirez"
-      ],
-      "date_created": "2026-11-30T17:14:55.528000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw830y"
     },
     {
       "task_id": "1an4hvw7zh3",
@@ -15980,32 +15994,6 @@
       ],
       "date_created": "2026-11-27T16:00:29.866000+00:00",
       "url": "https://app.clickup.com/t/1an4hvw7v3m"
-    },
-    {
-      "task_id": "1an4hvw7v16",
-      "name": "L74-TOF-C409 Yapper Peluquera-Cristian-CSDavid",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "category": "en_curso",
-      "status": "en curso",
-      "assignees": [
-        "Cristian Echeverri"
-      ],
-      "date_created": "2026-11-27T15:35:01.901000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw7v16"
-    },
-    {
-      "task_id": "1an4hvw7tpv",
-      "name": "L74-TOF-Yapper Aniversario #1-Cristian-CSDavid",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "category": "en_curso",
-      "status": "en curso",
-      "assignees": [
-        "Cristian Echeverri"
-      ],
-      "date_created": "2026-11-27T11:18:54.247000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw7tpv"
     },
     {
       "task_id": "1an4hvw7tpu",
@@ -16071,19 +16059,6 @@
       ],
       "date_created": "2026-11-08T12:47:32.675000+00:00",
       "url": "https://app.clickup.com/t/869fpbv55"
-    },
-    {
-      "task_id": "869fpbtnq",
-      "name": "TOF-L71-C408 Entrevista Calle-Cristian-CSDavid",
-      "client": "HAIR BIOLABS",
-      "list": "Producción",
-      "category": "revision",
-      "status": "revisión",
-      "assignees": [
-        "Cristian Echeverri"
-      ],
-      "date_created": "2026-11-08T12:22:29.025000+00:00",
-      "url": "https://app.clickup.com/t/869fpbtnq"
     },
     {
       "task_id": "869fmzj19",
@@ -16262,32 +16237,6 @@
       "url": "https://app.clickup.com/t/1an4hvw8vzm"
     },
     {
-      "task_id": "1an4hvw8vzk",
-      "name": "BOF-Regalo Papá Noel-Gonzalo-CSDavid",
-      "client": "HAIR BIOLABS MX",
-      "list": "Producción USA",
-      "category": "asignado",
-      "status": "assigned",
-      "assignees": [
-        "Gonzalo Flores"
-      ],
-      "date_created": "2026-12-07T09:20:21.129000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw8vzk"
-    },
-    {
-      "task_id": "1an4hvw8vzj",
-      "name": "BOF-Navidad Mentira-Gonzalo-CSDavid",
-      "client": "HAIR BIOLABS MX",
-      "list": "Producción USA",
-      "category": "en_curso",
-      "status": "en curso",
-      "assignees": [
-        "Gonzalo Flores"
-      ],
-      "date_created": "2026-12-07T09:20:19.924000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw8vzj"
-    },
-    {
       "task_id": "1an4hvw8gnc",
       "name": "TOF-L20-C48 Dra Caso Paciente-Cristian-CSDavid",
       "client": "HAIR BIOLABS MX",
@@ -16331,8 +16280,8 @@
       "name": "TOF-L20-C47 FAGA Storytelling-Yesenia-CSDavid",
       "client": "HAIR BIOLABS MX",
       "list": "Producción USA",
-      "category": "asignado",
-      "status": "assigned",
+      "category": "en_curso",
+      "status": "en curso",
       "assignees": [
         "Yesenia Casas Usuga"
       ],
@@ -16364,45 +16313,6 @@
       ],
       "date_created": "2026-11-27T11:28:11.967000+00:00",
       "url": "https://app.clickup.com/t/1an4hvw7tr1"
-    },
-    {
-      "task_id": "1an4hvw7muf",
-      "name": "MOF-L19-C46 Producto Animado-Yesenia-CSDavid",
-      "client": "HAIR BIOLABS MX",
-      "list": "Producción USA",
-      "category": "en_curso",
-      "status": "en curso",
-      "assignees": [
-        "Yesenia Casas Usuga"
-      ],
-      "date_created": "2026-11-26T09:34:16.882000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw7muf"
-    },
-    {
-      "task_id": "1an4hvw6fxp",
-      "name": "TOF-L19-C42 Dra AGA-Gonzalo-CSDavid",
-      "client": "HAIR BIOLABS MX",
-      "list": "Producción USA",
-      "category": "aprobado",
-      "status": "aprobado",
-      "assignees": [
-        "Gonzalo Flores"
-      ],
-      "date_created": "2026-11-18T10:48:52.267000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw6fxp"
-    },
-    {
-      "task_id": "1an4hvw6fm7",
-      "name": "TOF-L19-C41 Proteger la raíz-Gonzalo-CSDavid",
-      "client": "HAIR BIOLABS MX",
-      "list": "Producción USA",
-      "category": "aprobado",
-      "status": "aprobado",
-      "assignees": [
-        "Gonzalo Flores"
-      ],
-      "date_created": "2026-11-18T10:14:56.631000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw6fm7"
     },
     {
       "task_id": "1an4hvw6590",
@@ -16656,6 +16566,19 @@
       "url": "https://app.clickup.com/t/1an4hvw8zkp"
     },
     {
+      "task_id": "1an4hvw8u36",
+      "name": "Concepto Propio - #3 - tu crema cara no sirve - CsGonzalo",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "aprobado",
+      "status": "approved",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-12-06T14:41:12.816000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw8u36"
+    },
+    {
       "task_id": "1an4hvw805c",
       "name": "L18-Puerta Cerrada-VX #VSL B-Roll-Cristian",
       "client": "Lyssoderma",
@@ -16667,6 +16590,45 @@
       ],
       "date_created": "2026-11-30T10:52:28.491000+00:00",
       "url": "https://app.clickup.com/t/1an4hvw805c"
+    },
+    {
+      "task_id": "1an4hvw805b",
+      "name": "L18-Entrevista en la calle-VX #Entrevista-Gonzalo F.",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "revision",
+      "status": "revision",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-11-30T10:51:59.661000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw805b"
+    },
+    {
+      "task_id": "1an4hvw7quh",
+      "name": "L17-Fábrica de Cólageno-VX #Podcast-Dayana",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "aprobado",
+      "status": "approved",
+      "assignees": [
+        "Dayana Caicedo"
+      ],
+      "date_created": "2026-11-26T18:57:16.901000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw7quh"
+    },
+    {
+      "task_id": "1an4hvw7que",
+      "name": "L17-Multinacionales Secreto-VX #Founder-Podcast-Dayana",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "revision",
+      "status": "revision",
+      "assignees": [
+        "Dayana Caicedo"
+      ],
+      "date_created": "2026-11-26T18:56:52.103000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw7que"
     },
     {
       "task_id": "1an4hvw7qu9",
@@ -16686,8 +16648,8 @@
       "name": "L17-Dejé el Botox-VX #Yapper-Cristian",
       "client": "Lyssoderma",
       "list": "Producción",
-      "category": "asignado",
-      "status": "assigned",
+      "category": "en_curso",
+      "status": "en curso",
       "assignees": [
         "Cristian Echeverri"
       ],
@@ -16712,8 +16674,8 @@
       "name": "L18-Almacén Error BFCM-VX #Oferta-Cristian",
       "client": "Lyssoderma",
       "list": "Producción",
-      "category": "revision",
-      "status": "revision",
+      "category": "aprobado",
+      "status": "approved",
       "assignees": [
         "Cristian Echeverri"
       ],
@@ -16725,8 +16687,8 @@
       "name": "L18-Preparación Pedido BFCM-VX #Oferta-Cristian",
       "client": "Lyssoderma",
       "list": "Producción",
-      "category": "revision",
-      "status": "revision",
+      "category": "aprobado",
+      "status": "approved",
       "assignees": [
         "Cristian Echeverri"
       ],
@@ -16738,8 +16700,8 @@
       "name": "L16-Rellenos Líneas de Marioneta-VX #VSL Autoridad-Cristian",
       "client": "Lyssoderma",
       "list": "Producción",
-      "category": "revision",
-      "status": "revision",
+      "category": "aprobado",
+      "status": "approved",
       "assignees": [
         "Cristian Echeverri"
       ],
@@ -16747,25 +16709,12 @@
       "url": "https://app.clickup.com/t/1an4hvw61n4"
     },
     {
-      "task_id": "869fpgwnc",
-      "name": "L15-Menopausia-ITER1-VX #Autoridad-Cristian",
-      "client": "Lyssoderma",
-      "list": "Producción",
-      "category": "revision",
-      "status": "revision",
-      "assignees": [
-        "Cristian Echeverri"
-      ],
-      "date_created": "2026-11-09T16:44:09.579000+00:00",
-      "url": "https://app.clickup.com/t/869fpgwnc"
-    },
-    {
       "task_id": "869fn6pny",
       "name": "L14-Sala de Espera-VX #DramaAd-Cristian",
       "client": "Lyssoderma",
       "list": "Producción",
-      "category": "revision",
-      "status": "revision",
+      "category": "en_curso",
+      "status": "en curso",
       "assignees": [
         "Cristian Echeverri"
       ],
@@ -17699,31 +17648,17 @@
       "url": "https://app.clickup.com/t/1an4hvw8qhv"
     },
     {
-      "task_id": "1an4hvw8qhq",
-      "name": "BOF-L80-C01 No te dejes estafar-Dayana-CSGil",
+      "task_id": "869fq0ny1",
+      "name": "BOF-L72-C01 Trabajadora Bodega-Cristian-CSGil",
       "client": "ZENDI",
       "list": "Producción ZENDI",
-      "category": "revision",
-      "status": "revisión",
+      "category": "en_curso",
+      "status": "en proceso",
       "assignees": [
-        "Dayana Caicedo"
+        "Cristian Echeverri"
       ],
-      "date_created": "2026-12-04T19:32:42.177000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw8qhq"
-    },
-    {
-      "task_id": "1an4hvw77vx",
-      "name": "TOF-LYM-C05 Gimnasio-Daniel-CSLeonidas",
-      "client": "ZENDI",
-      "list": "Producción ZENDI",
-      "category": "aprobado",
-      "status": "lanzar",
-      "assignees": [
-        "Leonidas",
-        "Daniel Meneses (daniel Meneses)"
-      ],
-      "date_created": "2026-11-23T16:06:57.118000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw77vx"
+      "date_created": "2026-11-14T00:18:05.979000+00:00",
+      "url": "https://app.clickup.com/t/869fq0ny1"
     },
     {
       "task_id": "869epbxm5",
@@ -22833,15 +22768,295 @@
       "category": "completado",
       "assignee": "Cristian Echeverri",
       "url": "https://app.clickup.com/t/869fq0ny1"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "1an4hvw8mve",
+      "name": "BOF-Despido por Oferta-Cristian-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "en_curso",
+      "assignee": "Cristian Echeverri",
+      "url": "https://app.clickup.com/t/1an4hvw8mve"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "1an4hvw8mr4",
+      "name": "BOF-Regalo Papá Noel-Cristian-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "en_curso",
+      "assignee": "Cristian Echeverri",
+      "url": "https://app.clickup.com/t/1an4hvw8mr4"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "1an4hvw8mkz",
+      "name": "BOF-Navidad Mentira-Cristian-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "en_curso",
+      "assignee": "Cristian Echeverri",
+      "url": "https://app.clickup.com/t/1an4hvw8mkz"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "1an4hvw8gk9",
+      "name": "TOF-L20-C47 FAGA Storytelling-Yesenia-CSDavid",
+      "client": "HAIR BIOLABS MX",
+      "list": "Producción USA",
+      "category": "en_curso",
+      "assignee": "Yesenia Casas Usuga",
+      "url": "https://app.clickup.com/t/1an4hvw8gk9"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "1an4hvw7qu8",
+      "name": "L17-Dejé el Botox-VX #Yapper-Cristian",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "en_curso",
+      "assignee": "Cristian Echeverri",
+      "url": "https://app.clickup.com/t/1an4hvw7qu8"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "869fn6pny",
+      "name": "L14-Sala de Espera-VX #DramaAd-Cristian",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "en_curso",
+      "assignee": "Cristian Echeverri",
+      "url": "https://app.clickup.com/t/869fn6pny"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "869fq0ny1",
+      "name": "BOF-L72-C01 Trabajadora Bodega-Cristian-CSGil",
+      "client": "ZENDI",
+      "list": "Producción ZENDI",
+      "category": "en_curso",
+      "assignee": "Cristian Echeverri",
+      "url": "https://app.clickup.com/t/869fq0ny1"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "1an4hvw805b",
+      "name": "L18-Entrevista en la calle-VX #Entrevista-Gonzalo F.",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "revision",
+      "assignee": "Gonzalo Flores",
+      "url": "https://app.clickup.com/t/1an4hvw805b"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "1an4hvw7que",
+      "name": "L17-Multinacionales Secreto-VX #Founder-Podcast-Dayana",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "revision",
+      "assignee": "Dayana Caicedo",
+      "url": "https://app.clickup.com/t/1an4hvw7que"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "1an4hvw8u36",
+      "name": "Concepto Propio - #3 - tu crema cara no sirve - CsGonzalo",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "aprobado",
+      "assignee": "Gonzalo Flores",
+      "url": "https://app.clickup.com/t/1an4hvw8u36"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "1an4hvw7quh",
+      "name": "L17-Fábrica de Cólageno-VX #Podcast-Dayana",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "aprobado",
+      "assignee": "Dayana Caicedo",
+      "url": "https://app.clickup.com/t/1an4hvw7quh"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "1an4hvw78b8",
+      "name": "L18-Almacén Error BFCM-VX #Oferta-Cristian",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "aprobado",
+      "assignee": "Cristian Echeverri",
+      "url": "https://app.clickup.com/t/1an4hvw78b8"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "1an4hvw7890",
+      "name": "L18-Preparación Pedido BFCM-VX #Oferta-Cristian",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "aprobado",
+      "assignee": "Cristian Echeverri",
+      "url": "https://app.clickup.com/t/1an4hvw7890"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "1an4hvw61n4",
+      "name": "L16-Rellenos Líneas de Marioneta-VX #VSL Autoridad-Cristian",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "aprobado",
+      "assignee": "Cristian Echeverri",
+      "url": "https://app.clickup.com/t/1an4hvw61n4"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "1an4hvw8qf8",
+      "name": "MOF-Producto 1-Alejandra-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "completado",
+      "assignee": "Alejandra Ramirez",
+      "url": "https://app.clickup.com/t/1an4hvw8qf8"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "1an4hvw8mvg",
+      "name": "BOF-Despido por Oferta-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "completado",
+      "assignee": "Gonzalo Flores",
+      "url": "https://app.clickup.com/t/1an4hvw8mvg"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "1an4hvw8mtb",
+      "name": "BOF-Promo Marido-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "completado",
+      "assignee": "Gonzalo Flores",
+      "url": "https://app.clickup.com/t/1an4hvw8mtb"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "1an4hvw8mr5",
+      "name": "BOF-Regalo Papá Noel-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "completado",
+      "assignee": "Gonzalo Flores",
+      "url": "https://app.clickup.com/t/1an4hvw8mr5"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "1an4hvw8mm1",
+      "name": "BOF-Navidad Mentira-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "completado",
+      "assignee": "Gonzalo Flores",
+      "url": "https://app.clickup.com/t/1an4hvw8mm1"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "1an4hvw8ewc",
+      "name": "Concepto Propio - #11-PIZARRA -CsGonzalo",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "completado",
+      "assignee": "Gonzalo Flores",
+      "url": "https://app.clickup.com/t/1an4hvw8ewc"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "1an4hvw8eb3",
+      "name": "Prueba Erick #5 AGA Mujer-Erick-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "completado",
+      "assignee": "Erick Morales",
+      "url": "https://app.clickup.com/t/1an4hvw8eb3"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "1an4hvw8eaz",
+      "name": "Prueba Erick #1 Storytelling Mujer-Erick-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "completado",
+      "assignee": "Erick Morales",
+      "url": "https://app.clickup.com/t/1an4hvw8eaz"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "1an4hvw856j",
+      "name": "TOF-L74-Caída Españoles 3D-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "completado",
+      "assignee": "Gonzalo Flores",
+      "url": "https://app.clickup.com/t/1an4hvw856j"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "1an4hvw830y",
+      "name": "BOF-PROMO 50% CW-VX-Alejandra-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "completado",
+      "assignee": "Alejandra Ramirez",
+      "url": "https://app.clickup.com/t/1an4hvw830y"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "1an4hvw6fxp",
+      "name": "TOF-L19-C42 Dra AGA-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS MX",
+      "list": "Producción USA",
+      "category": "completado",
+      "assignee": "Gonzalo Flores",
+      "url": "https://app.clickup.com/t/1an4hvw6fxp"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "1an4hvw6fm7",
+      "name": "TOF-L19-C41 Proteger la raíz-Gonzalo-CSDavid",
+      "client": "HAIR BIOLABS MX",
+      "list": "Producción USA",
+      "category": "completado",
+      "assignee": "Gonzalo Flores",
+      "url": "https://app.clickup.com/t/1an4hvw6fm7"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "1an4hvw77vx",
+      "name": "TOF-LYM-C05 Gimnasio-Daniel-CSLeonidas",
+      "client": "ZENDI",
+      "list": "Producción ZENDI",
+      "category": "completado",
+      "assignee": "Leonidas",
+      "url": "https://app.clickup.com/t/1an4hvw77vx"
+    },
+    {
+      "ts": "2026-12-09T19:01:40.632833+00:00",
+      "task_id": "1an4hvw77vx",
+      "name": "TOF-LYM-C05 Gimnasio-Daniel-CSLeonidas",
+      "client": "ZENDI",
+      "list": "Producción ZENDI",
+      "category": "completado",
+      "assignee": "Daniel Meneses (daniel Meneses)",
+      "url": "https://app.clickup.com/t/1an4hvw77vx"
     }
   ],
   "stats": {
     "total_tasks_in_snapshot": 1594,
-    "total_completed": 1174,
-    "total_completed_with_dates": 1174,
-    "total_completed_with_done": 1174,
-    "total_currently_assigned": 206,
-    "total_transitions_logged": 473,
+    "total_completed": 1186,
+    "total_completed_with_dates": 1186,
+    "total_completed_with_done": 1186,
+    "total_currently_assigned": 189,
+    "total_transitions_logged": 501,
     "total_editors": 33
   }
 }
