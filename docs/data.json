@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T20:57:21.358160+00:00",
-  "snapshot_timestamp": "2026-12-10T20:57:02.424055",
+  "generated_at": "2026-12-11T01:35:03.793499+00:00",
+  "snapshot_timestamp": "2026-12-11T01:34:38.882618",
   "editors": [
     "Alejandra Ramirez",
     "Andres Parias",
@@ -11971,6 +11971,19 @@
       "url": "https://app.clickup.com/t/869bpv1w0"
     },
     {
+      "task_id": "1an4hvw8u36",
+      "name": "Concepto Propio - #3 - tu crema cara no sirve - CsGonzalo",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-12-06T14:41:12.816000+00:00",
+      "date_done": "2026-12-09T18:40:13.821000+00:00",
+      "lead_time_hours": 75.98,
+      "url": "https://app.clickup.com/t/1an4hvw8u36"
+    },
+    {
       "task_id": "1an4hvw8h61",
       "name": "Reel Toy La Puerta de la Piel-IA-CSLeonidas",
       "client": "Lyssoderma",
@@ -12010,6 +12023,19 @@
       "url": "https://app.clickup.com/t/1an4hvw8fm2"
     },
     {
+      "task_id": "1an4hvw805b",
+      "name": "L18-Entrevista en la calle-VX #Entrevista-Gonzalo F.",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "assignees": [
+        "Gonzalo Flores"
+      ],
+      "date_created": "2026-11-30T10:51:59.661000+00:00",
+      "date_done": "2026-12-09T23:43:17.840000+00:00",
+      "lead_time_hours": 228.86,
+      "url": "https://app.clickup.com/t/1an4hvw805b"
+    },
+    {
       "task_id": "1an4hvw7w1y",
       "name": "Concepto Propio - #2 - tu crema cara no sirve - CsGonzalo-VX",
       "client": "Lyssoderma",
@@ -12021,6 +12047,19 @@
       "date_done": "2026-11-30T16:49:21.938000+00:00",
       "lead_time_hours": 64.82,
       "url": "https://app.clickup.com/t/1an4hvw7w1y"
+    },
+    {
+      "task_id": "1an4hvw7quh",
+      "name": "L17-Fábrica de Cólageno-VX #Podcast-Dayana",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "assignees": [
+        "Dayana Caicedo"
+      ],
+      "date_created": "2026-11-26T18:57:16.901000+00:00",
+      "date_done": "2026-12-09T18:45:25.301000+00:00",
+      "lead_time_hours": 311.8,
+      "url": "https://app.clickup.com/t/1an4hvw7quh"
     },
     {
       "task_id": "1an4hvw7b9a",
@@ -12075,6 +12114,19 @@
       "url": "https://app.clickup.com/t/1an4hvw78bw"
     },
     {
+      "task_id": "1an4hvw78b8",
+      "name": "L18-Almacén Error Navidad-VX #Oferta-Cristian",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "assignees": [
+        "Cristian Echeverri"
+      ],
+      "date_created": "2026-11-23T18:17:24.457000+00:00",
+      "date_done": "2026-12-09T18:46:58.697000+00:00",
+      "lead_time_hours": 384.49,
+      "url": "https://app.clickup.com/t/1an4hvw78b8"
+    },
+    {
       "task_id": "1an4hvw789n",
       "name": "L18-Coche BFCM-VX #Oferta-Dayana",
       "client": "Lyssoderma",
@@ -12086,6 +12138,19 @@
       "date_done": "2026-11-26T19:25:21.091000+00:00",
       "lead_time_hours": 73.51,
       "url": "https://app.clickup.com/t/1an4hvw789n"
+    },
+    {
+      "task_id": "1an4hvw7890",
+      "name": "L18-Preparación Pedido Navidad-VX #Oferta-Cristian",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "assignees": [
+        "Cristian Echeverri"
+      ],
+      "date_created": "2026-11-23T17:46:53.879000+00:00",
+      "date_done": "2026-12-09T18:46:19.367000+00:00",
+      "lead_time_hours": 384.99,
+      "url": "https://app.clickup.com/t/1an4hvw7890"
     },
     {
       "task_id": "1an4hvw788n",
@@ -12346,6 +12411,19 @@
       "date_done": "2026-11-19T22:34:07.446000+00:00",
       "lead_time_hours": 83.36,
       "url": "https://app.clickup.com/t/1an4hvw61q5"
+    },
+    {
+      "task_id": "1an4hvw61n4",
+      "name": "L16-Rellenos Líneas de Marioneta-VX #VSL Autoridad-Cristian",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "assignees": [
+        "Cristian Echeverri"
+      ],
+      "date_created": "2026-11-16T11:05:34.831000+00:00",
+      "date_done": "2026-12-09T18:53:20.616000+00:00",
+      "lead_time_hours": 559.8,
+      "url": "https://app.clickup.com/t/1an4hvw61n4"
     },
     {
       "task_id": "869fpyp5v",
@@ -15818,8 +15896,8 @@
       "name": "BOF-Despido por Oferta-Yesenia-CSDavid",
       "client": "HAIR BIOLABS",
       "list": "Producción",
-      "category": "asignado",
-      "status": "assigned",
+      "category": "en_curso",
+      "status": "en curso",
       "assignees": [
         "Yesenia Casas Usuga"
       ],
@@ -16501,19 +16579,6 @@
       "url": "https://app.clickup.com/t/1an4hvw8zkp"
     },
     {
-      "task_id": "1an4hvw8u36",
-      "name": "Concepto Propio - #3 - tu crema cara no sirve - CsGonzalo",
-      "client": "Lyssoderma",
-      "list": "Producción",
-      "category": "aprobado",
-      "status": "approved",
-      "assignees": [
-        "Gonzalo Flores"
-      ],
-      "date_created": "2026-12-06T14:41:12.816000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw8u36"
-    },
-    {
       "task_id": "1an4hvw805c",
       "name": "L18-Puerta Cerrada-VX #VSL B-Roll-Cristian",
       "client": "Lyssoderma",
@@ -16525,32 +16590,6 @@
       ],
       "date_created": "2026-11-30T10:52:28.491000+00:00",
       "url": "https://app.clickup.com/t/1an4hvw805c"
-    },
-    {
-      "task_id": "1an4hvw805b",
-      "name": "L18-Entrevista en la calle-VX #Entrevista-Gonzalo F.",
-      "client": "Lyssoderma",
-      "list": "Producción",
-      "category": "aprobado",
-      "status": "approved",
-      "assignees": [
-        "Gonzalo Flores"
-      ],
-      "date_created": "2026-11-30T10:51:59.661000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw805b"
-    },
-    {
-      "task_id": "1an4hvw7quh",
-      "name": "L17-Fábrica de Cólageno-VX #Podcast-Dayana",
-      "client": "Lyssoderma",
-      "list": "Producción",
-      "category": "aprobado",
-      "status": "approved",
-      "assignees": [
-        "Dayana Caicedo"
-      ],
-      "date_created": "2026-11-26T18:57:16.901000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw7quh"
     },
     {
       "task_id": "1an4hvw7qu9",
@@ -16590,45 +16629,6 @@
       ],
       "date_created": "2026-11-26T18:54:22.212000+00:00",
       "url": "https://app.clickup.com/t/1an4hvw7qu3"
-    },
-    {
-      "task_id": "1an4hvw78b8",
-      "name": "L18-Almacén Error BFCM-VX #Oferta-Cristian",
-      "client": "Lyssoderma",
-      "list": "Producción",
-      "category": "aprobado",
-      "status": "approved",
-      "assignees": [
-        "Cristian Echeverri"
-      ],
-      "date_created": "2026-11-23T18:17:24.457000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw78b8"
-    },
-    {
-      "task_id": "1an4hvw7890",
-      "name": "L18-Preparación Pedido BFCM-VX #Oferta-Cristian",
-      "client": "Lyssoderma",
-      "list": "Producción",
-      "category": "aprobado",
-      "status": "approved",
-      "assignees": [
-        "Cristian Echeverri"
-      ],
-      "date_created": "2026-11-23T17:46:53.879000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw7890"
-    },
-    {
-      "task_id": "1an4hvw61n4",
-      "name": "L16-Rellenos Líneas de Marioneta-VX #VSL Autoridad-Cristian",
-      "client": "Lyssoderma",
-      "list": "Producción",
-      "category": "aprobado",
-      "status": "approved",
-      "assignees": [
-        "Cristian Echeverri"
-      ],
-      "date_created": "2026-11-16T11:05:34.831000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw61n4"
     },
     {
       "task_id": "869fpgwnc",
@@ -16684,7 +16684,7 @@
     },
     {
       "task_id": "1an4hvw98hb",
-      "name": "L18-Almacén Error BFCM-VX #Oferta-Cristian",
+      "name": "L18-Almacén Error Navidad-VX #Oferta-Cristian",
       "client": "Lyssoderma",
       "list": "Producción (LATAM)",
       "category": "aprobado",
@@ -16697,7 +16697,7 @@
     },
     {
       "task_id": "1an4hvw98ha",
-      "name": "L18-Preparación Pedido BFCM-VX #Oferta-Cristian",
+      "name": "L18-Preparación Pedido Navidad-VX #Oferta-Cristian",
       "client": "Lyssoderma",
       "list": "Producción (LATAM)",
       "category": "aprobado",
@@ -16709,17 +16709,17 @@
       "url": "https://app.clickup.com/t/1an4hvw98ha"
     },
     {
-      "task_id": "1an4hvw98h8",
-      "name": "TR-L17-Fábrica de Cólageno-VX #Podcast-Dayana",
+      "task_id": "1an4hvw98h9",
+      "name": "TR-Concepto Propio - #3 - tu crema cara no sirve - CsGonzalo",
       "client": "Lyssoderma",
       "list": "Producción (LATAM)",
-      "category": "asignado",
-      "status": "assigned",
+      "category": "aprobado",
+      "status": "approved",
       "assignees": [
-        "Dayana Caicedo"
+        "Gonzalo Flores"
       ],
-      "date_created": "2026-12-09T19:18:22.524000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw98h8"
+      "date_created": "2026-12-09T19:18:23.081000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw98h9"
     },
     {
       "task_id": "1an4hvw89w8",
@@ -16824,6 +16824,19 @@
       ],
       "date_created": "2026-12-01T12:53:38.896000+00:00",
       "url": "https://app.clickup.com/t/1an4hvw86wf"
+    },
+    {
+      "task_id": "1an4hvw63xc",
+      "name": "TR-L12-Mayor Error Líneas de Marioneta-VX-LATAM #VSL Autoridad-Cristian",
+      "client": "Lyssoderma",
+      "list": "Producción (LATAM)",
+      "category": "aprobado",
+      "status": "approved",
+      "assignees": [
+        "Cristian Echeverri"
+      ],
+      "date_created": "2026-11-16T17:56:59.126000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw63xc"
     },
     {
       "task_id": "869fmndu2",
@@ -17596,30 +17609,43 @@
       "url": "https://app.clickup.com/t/1an4hvw8qj4"
     },
     {
-      "task_id": "1an4hvw8qj2",
-      "name": "BOF-L80-C04 Por Dentro del Parche-Dayana-CSGil",
-      "client": "ZENDI",
-      "list": "Producción ZENDI",
-      "category": "asignado",
-      "status": "asignado",
-      "assignees": [
-        "Dayana Caicedo"
-      ],
-      "date_created": "2026-12-04T20:03:08.670000+00:00",
-      "url": "https://app.clickup.com/t/1an4hvw8qj2"
-    },
-    {
       "task_id": "1an4hvw8qhy",
       "name": "BOF-L80-C03 Oferta 5+5-Dayana-CSGil",
       "client": "ZENDI",
       "list": "Producción ZENDI",
-      "category": "asignado",
-      "status": "asignado",
+      "category": "aprobado",
+      "status": "lanzar",
       "assignees": [
         "Dayana Caicedo"
       ],
       "date_created": "2026-12-04T19:54:24.474000+00:00",
       "url": "https://app.clickup.com/t/1an4hvw8qhy"
+    },
+    {
+      "task_id": "1an4hvw8qhv",
+      "name": "BOF-L80-C02 Frasco Olvidado-Dayana-CSGil",
+      "client": "ZENDI",
+      "list": "Producción ZENDI",
+      "category": "aprobado",
+      "status": "lanzar",
+      "assignees": [
+        "Dayana Caicedo"
+      ],
+      "date_created": "2026-12-04T19:40:59.024000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw8qhv"
+    },
+    {
+      "task_id": "1an4hvw8qhq",
+      "name": "BOF-L80-C01 No te dejes estafar-Dayana-CSGil",
+      "client": "ZENDI",
+      "list": "Producción ZENDI",
+      "category": "aprobado",
+      "status": "lanzar",
+      "assignees": [
+        "Dayana Caicedo"
+      ],
+      "date_created": "2026-12-04T19:32:42.177000+00:00",
+      "url": "https://app.clickup.com/t/1an4hvw8qhq"
     },
     {
       "task_id": "869fq0ny1",
@@ -23102,15 +23128,135 @@
       "category": "completado",
       "assignee": "Gonzalo Flores",
       "url": "https://app.clickup.com/t/1an4hvw6zer"
+    },
+    {
+      "ts": "2026-12-11T01:35:03.561800+00:00",
+      "task_id": "1an4hvw8mvf",
+      "name": "BOF-Despido por Oferta-Yesenia-CSDavid",
+      "client": "HAIR BIOLABS",
+      "list": "Producción",
+      "category": "en_curso",
+      "assignee": "Yesenia Casas Usuga",
+      "url": "https://app.clickup.com/t/1an4hvw8mvf"
+    },
+    {
+      "ts": "2026-12-11T01:35:03.561800+00:00",
+      "task_id": "1an4hvw98h9",
+      "name": "TR-Concepto Propio - #3 - tu crema cara no sirve - CsGonzalo",
+      "client": "Lyssoderma",
+      "list": "Producción (LATAM)",
+      "category": "aprobado",
+      "assignee": "Gonzalo Flores",
+      "url": "https://app.clickup.com/t/1an4hvw98h9"
+    },
+    {
+      "ts": "2026-12-11T01:35:03.561800+00:00",
+      "task_id": "1an4hvw63xc",
+      "name": "TR-L12-Mayor Error Líneas de Marioneta-VX-LATAM #VSL Autoridad-Cristian",
+      "client": "Lyssoderma",
+      "list": "Producción (LATAM)",
+      "category": "aprobado",
+      "assignee": "Cristian Echeverri",
+      "url": "https://app.clickup.com/t/1an4hvw63xc"
+    },
+    {
+      "ts": "2026-12-11T01:35:03.561800+00:00",
+      "task_id": "1an4hvw8qhy",
+      "name": "BOF-L80-C03 Oferta 5+5-Dayana-CSGil",
+      "client": "ZENDI",
+      "list": "Producción ZENDI",
+      "category": "aprobado",
+      "assignee": "Dayana Caicedo",
+      "url": "https://app.clickup.com/t/1an4hvw8qhy"
+    },
+    {
+      "ts": "2026-12-11T01:35:03.561800+00:00",
+      "task_id": "1an4hvw8qhv",
+      "name": "BOF-L80-C02 Frasco Olvidado-Dayana-CSGil",
+      "client": "ZENDI",
+      "list": "Producción ZENDI",
+      "category": "aprobado",
+      "assignee": "Dayana Caicedo",
+      "url": "https://app.clickup.com/t/1an4hvw8qhv"
+    },
+    {
+      "ts": "2026-12-11T01:35:03.561800+00:00",
+      "task_id": "1an4hvw8qhq",
+      "name": "BOF-L80-C01 No te dejes estafar-Dayana-CSGil",
+      "client": "ZENDI",
+      "list": "Producción ZENDI",
+      "category": "aprobado",
+      "assignee": "Dayana Caicedo",
+      "url": "https://app.clickup.com/t/1an4hvw8qhq"
+    },
+    {
+      "ts": "2026-12-11T01:35:03.561800+00:00",
+      "task_id": "1an4hvw8u36",
+      "name": "Concepto Propio - #3 - tu crema cara no sirve - CsGonzalo",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "completado",
+      "assignee": "Gonzalo Flores",
+      "url": "https://app.clickup.com/t/1an4hvw8u36"
+    },
+    {
+      "ts": "2026-12-11T01:35:03.561800+00:00",
+      "task_id": "1an4hvw805b",
+      "name": "L18-Entrevista en la calle-VX #Entrevista-Gonzalo F.",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "completado",
+      "assignee": "Gonzalo Flores",
+      "url": "https://app.clickup.com/t/1an4hvw805b"
+    },
+    {
+      "ts": "2026-12-11T01:35:03.561800+00:00",
+      "task_id": "1an4hvw7quh",
+      "name": "L17-Fábrica de Cólageno-VX #Podcast-Dayana",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "completado",
+      "assignee": "Dayana Caicedo",
+      "url": "https://app.clickup.com/t/1an4hvw7quh"
+    },
+    {
+      "ts": "2026-12-11T01:35:03.561800+00:00",
+      "task_id": "1an4hvw78b8",
+      "name": "L18-Almacén Error Navidad-VX #Oferta-Cristian",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "completado",
+      "assignee": "Cristian Echeverri",
+      "url": "https://app.clickup.com/t/1an4hvw78b8"
+    },
+    {
+      "ts": "2026-12-11T01:35:03.561800+00:00",
+      "task_id": "1an4hvw7890",
+      "name": "L18-Preparación Pedido Navidad-VX #Oferta-Cristian",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "completado",
+      "assignee": "Cristian Echeverri",
+      "url": "https://app.clickup.com/t/1an4hvw7890"
+    },
+    {
+      "ts": "2026-12-11T01:35:03.561800+00:00",
+      "task_id": "1an4hvw61n4",
+      "name": "L16-Rellenos Líneas de Marioneta-VX #VSL Autoridad-Cristian",
+      "client": "Lyssoderma",
+      "list": "Producción",
+      "category": "completado",
+      "assignee": "Cristian Echeverri",
+      "url": "https://app.clickup.com/t/1an4hvw61n4"
     }
   ],
   "stats": {
-    "total_tasks_in_snapshot": 1602,
-    "total_completed": 1189,
-    "total_completed_with_dates": 1189,
-    "total_completed_with_done": 1189,
-    "total_currently_assigned": 184,
-    "total_transitions_logged": 509,
+    "total_tasks_in_snapshot": 1603,
+    "total_completed": 1195,
+    "total_completed_with_dates": 1195,
+    "total_completed_with_done": 1195,
+    "total_currently_assigned": 180,
+    "total_transitions_logged": 521,
     "total_editors": 33
   }
 }
