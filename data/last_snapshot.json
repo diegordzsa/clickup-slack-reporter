@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T01:34:38.882618",
+  "timestamp": "2026-12-12T01:31:54.399042",
   "tasks": {
     "1an4hvw8zw8": {
       "name": "S50-TOF-HB-D3 | TOFU Drama (>4m) [ES Hombre 40+] · El Policía y la Foto del DNI",
@@ -102,46 +102,46 @@
     },
     "1an4hvw8zkk": {
       "name": "S50-HB-ES-02 · Pack BOF Navidad (Mentira / Marido / Regalo) + Scroll Web · Ester · CSLeonidas",
-      "status": "assigned",
+      "status": "aprobado",
       "assignee": "Ester Vosniuk, Leonidas",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw8zkk",
       "date_created": "2026-12-08T02:11:12.604000+00:00",
-      "date_updated": "2026-12-10T13:14:10.855000+00:00",
-      "date_done": null
+      "date_updated": "2026-12-11T19:28:52.541000+00:00",
+      "date_done": "2026-12-11T19:28:52.541000+00:00"
     },
     "1an4hvw8zkj": {
       "name": "S50-HB-ES-01 · BOF Keeps (×3 Hooks) + Scroll Web · Ester · CSLeonidas",
-      "status": "assigned",
+      "status": "aprobado",
       "assignee": "Ester Vosniuk, Leonidas",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw8zkj",
       "date_created": "2026-12-08T02:10:54.537000+00:00",
-      "date_updated": "2026-12-09T23:33:02.546000+00:00",
-      "date_done": null
+      "date_updated": "2026-12-11T19:28:48.255000+00:00",
+      "date_done": "2026-12-11T19:28:48.255000+00:00"
     },
     "1an4hvw8vfe": {
       "name": "BOF-Despido por Oferta Cepillo masajeador-Gonzalo-CSDavid",
-      "status": "assigned",
+      "status": "draft",
       "assignee": "Gonzalo Flores",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw8vfe",
       "date_created": "2026-12-07T08:12:09.684000+00:00",
-      "date_updated": "2026-12-07T08:13:09.980000+00:00",
+      "date_updated": "2026-12-11T23:53:24.518000+00:00",
       "date_done": null
     },
     "1an4hvw8vfd": {
       "name": "BOF-Despido por Oferta Dermarroller-Gonzalo-CSDavid",
-      "status": "en curso",
+      "status": "draft",
       "assignee": "Gonzalo Flores",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw8vfd",
       "date_created": "2026-12-07T08:12:08.469000+00:00",
-      "date_updated": "2026-12-10T15:03:25.202000+00:00",
+      "date_updated": "2026-12-11T03:08:37.301000+00:00",
       "date_done": null
     },
     "1an4hvw8vfc": {
@@ -152,7 +152,7 @@
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw8vfc",
       "date_created": "2026-12-07T08:12:07.199000+00:00",
-      "date_updated": "2026-12-07T08:13:07.339000+00:00",
+      "date_updated": "2026-12-12T00:00:02.919000+00:00",
       "date_done": null
     },
     "1an4hvw8vfb": {
@@ -168,13 +168,13 @@
     },
     "1an4hvw8vfa": {
       "name": "BOF-Promo Marido Cepillo masajeador-Gonzalo-CSDavid",
-      "status": "assigned",
+      "status": "draft",
       "assignee": "Gonzalo Flores",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw8vfa",
       "date_created": "2026-12-07T08:12:04.568000+00:00",
-      "date_updated": "2026-12-07T08:13:05.216000+00:00",
+      "date_updated": "2026-12-11T14:45:07.951000+00:00",
       "date_done": null
     },
     "1an4hvw8vf9": {
@@ -196,7 +196,7 @@
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw8vf8",
       "date_created": "2026-12-07T08:12:02.159000+00:00",
-      "date_updated": "2026-12-07T08:12:38.390000+00:00",
+      "date_updated": "2026-12-12T00:02:21.215000+00:00",
       "date_done": null
     },
     "1an4hvw8vf6": {
@@ -267,24 +267,24 @@
     },
     "1an4hvw8qfa": {
       "name": "MOF-Interactivos-Alejandra-CSDavid",
-      "status": "assigned",
+      "status": "draft",
       "assignee": "Alejandra Ramirez",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw8qfa",
       "date_created": "2026-12-04T18:23:13.866000+00:00",
-      "date_updated": "2026-12-04T18:26:23.613000+00:00",
+      "date_updated": "2026-12-11T15:55:40.004000+00:00",
       "date_done": null
     },
     "1an4hvw8qf9": {
       "name": "MOF-Transformación-Alejandra-CSDavid",
-      "status": "en curso",
+      "status": "draft",
       "assignee": "Alejandra Ramirez",
       "client": "HAIR BIOLABS",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw8qf9",
       "date_created": "2026-12-04T18:23:12.453000+00:00",
-      "date_updated": "2026-12-08T05:05:28.523000+00:00",
+      "date_updated": "2026-12-11T17:42:40.093000+00:00",
       "date_done": null
     },
     "1an4hvw8qf8": {
@@ -11097,7 +11097,7 @@
       "list": "Producción USA",
       "url": "https://app.clickup.com/t/1an4hvw8vzr",
       "date_created": "2026-12-07T09:20:26.200000+00:00",
-      "date_updated": "2026-12-07T09:20:55.446000+00:00",
+      "date_updated": "2026-12-12T00:02:56.173000+00:00",
       "date_done": null
     },
     "1an4hvw8vzp": {
@@ -11113,13 +11113,13 @@
     },
     "1an4hvw8vzm": {
       "name": "BOF-Promo Marido-Gonzalo-CSDavid",
-      "status": "assigned",
+      "status": "draft",
       "assignee": "Gonzalo Flores",
       "client": "HAIR BIOLABS MX",
       "list": "Producción USA",
       "url": "https://app.clickup.com/t/1an4hvw8vzm",
       "date_created": "2026-12-07T09:20:23.003000+00:00",
-      "date_updated": "2026-12-07T09:20:53.473000+00:00",
+      "date_updated": "2026-12-11T15:45:22.320000+00:00",
       "date_done": null
     },
     "1an4hvw8vzk": {
@@ -12708,13 +12708,13 @@
     },
     "1an4hvw98n3": {
       "name": "L19-Botox Toxina-VX #VSL B-Roll-Gonzalo F",
-      "status": "assigned",
+      "status": "draft",
       "assignee": "Gonzalo Flores",
       "client": "Lyssoderma",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw98n3",
       "date_created": "2026-12-09T20:36:32.559000+00:00",
-      "date_updated": "2026-12-09T20:38:21.388000+00:00",
+      "date_updated": "2026-12-11T14:35:13.420000+00:00",
       "date_done": null
     },
     "1an4hvw8zwf": {
@@ -12785,14 +12785,14 @@
     },
     "1an4hvw8zq3": {
       "name": "S50-MOF-LY-02 · [20–39] MOFU Sin Filtro 30 Días Glass Skin · Daniel · CSLeonidas",
-      "status": "en curso",
+      "status": "approved",
       "assignee": "Leonidas, Daniel Meneses (Daniel Meneses)",
       "client": "Lyssoderma",
       "list": "Producción",
       "url": "https://app.clickup.com/t/1an4hvw8zq3",
       "date_created": "2026-12-08T03:29:37.681000+00:00",
-      "date_updated": "2026-12-10T19:44:28.818000+00:00",
-      "date_done": null
+      "date_updated": "2026-12-11T19:40:49.460000+00:00",
+      "date_done": "2026-12-11T19:40:49.460000+00:00"
     },
     "1an4hvw8zq0": {
       "name": "S50-MOF-LY-03 · [+45] MOFU Prueba Luz Lateral Poro en Lágrima · Daniel · CSLeonidas",
@@ -13588,13 +13588,13 @@
     },
     "869fpgwnc": {
       "name": "L15-Menopausia-ITER1-VX #Autoridad-Cristian",
-      "status": "revision",
+      "status": "draft",
       "assignee": "Cristian Echeverri",
       "client": "Lyssoderma",
       "list": "Producción",
       "url": "https://app.clickup.com/t/869fpgwnc",
       "date_created": "2026-11-09T16:44:09.579000+00:00",
-      "date_updated": "2026-12-09T19:02:05.897000+00:00",
+      "date_updated": "2026-12-11T07:26:26.912000+00:00",
       "date_done": null
     },
     "869fpgwmw": {
@@ -15029,13 +15029,13 @@
     },
     "1an4hvw98hc": {
       "name": "TR-L16-Rellenos Líneas de Marioneta-VX #VSL Autoridad-Cristian",
-      "status": "en curso",
+      "status": "draft",
       "assignee": "Cristian Echeverri",
       "client": "Lyssoderma",
       "list": "Producción (LATAM)",
       "url": "https://app.clickup.com/t/1an4hvw98hc",
       "date_created": "2026-12-09T19:18:24.467000+00:00",
-      "date_updated": "2026-12-10T02:12:32.286000+00:00",
+      "date_updated": "2026-12-11T06:41:10.137000+00:00",
       "date_done": null
     },
     "1an4hvw98hb": {
@@ -16195,36 +16195,36 @@
     },
     "1an4hvw8qj6": {
       "name": "BOF-L80-C06 28 Noches-Dayana-CSGil",
-      "status": "asignado",
+      "status": "lanzar",
       "assignee": "Dayana Caicedo",
       "client": "ZENDI",
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/1an4hvw8qj6",
       "date_created": "2026-12-04T20:17:34.791000+00:00",
-      "date_updated": "2026-12-04T20:17:34.791000+00:00",
-      "date_done": null
+      "date_updated": "2026-12-12T00:37:05.740000+00:00",
+      "date_done": "2026-12-12T00:37:05.740000+00:00"
     },
     "1an4hvw8qj4": {
       "name": "BOF-L80-C05 Último Día-Dayana-CSGil",
-      "status": "asignado",
+      "status": "lanzar",
       "assignee": "Dayana Caicedo",
       "client": "ZENDI",
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/1an4hvw8qj4",
       "date_created": "2026-12-04T20:11:40.345000+00:00",
-      "date_updated": "2026-12-04T20:11:40.345000+00:00",
-      "date_done": null
+      "date_updated": "2026-12-11T21:42:00.096000+00:00",
+      "date_done": "2026-12-11T21:42:00.096000+00:00"
     },
     "1an4hvw8qj2": {
       "name": "BOF-L80-C04 Por Dentro del Parche-Dayana-CSGil",
-      "status": "borrador",
+      "status": "lanzar",
       "assignee": "Dayana Caicedo",
       "client": "ZENDI",
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/1an4hvw8qj2",
       "date_created": "2026-12-04T20:03:08.670000+00:00",
-      "date_updated": "2026-12-11T01:28:30.258000+00:00",
-      "date_done": null
+      "date_updated": "2026-12-11T21:41:05.040000+00:00",
+      "date_done": "2026-12-11T21:41:05.039000+00:00"
     },
     "1an4hvw8qhy": {
       "name": "BOF-L80-C03 Oferta 5+5-Dayana-CSGil",
@@ -16239,24 +16239,24 @@
     },
     "1an4hvw8qhv": {
       "name": "BOF-L80-C02 Frasco Olvidado-Dayana-CSGil",
-      "status": "lanzar",
+      "status": "lanzado-hecho",
       "assignee": "Dayana Caicedo",
       "client": "ZENDI",
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/1an4hvw8qhv",
       "date_created": "2026-12-04T19:40:59.024000+00:00",
-      "date_updated": "2026-12-10T22:33:02.980000+00:00",
+      "date_updated": "2026-12-11T21:37:56.928000+00:00",
       "date_done": "2026-12-10T22:33:02.980000+00:00"
     },
     "1an4hvw8qhq": {
       "name": "BOF-L80-C01 No te dejes estafar-Dayana-CSGil",
-      "status": "lanzar",
+      "status": "lanzado-hecho",
       "assignee": "Dayana Caicedo",
       "client": "ZENDI",
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/1an4hvw8qhq",
       "date_created": "2026-12-04T19:32:42.177000+00:00",
-      "date_updated": "2026-12-10T22:25:59.009000+00:00",
+      "date_updated": "2026-12-11T21:37:54.630000+00:00",
       "date_done": "2026-12-10T22:25:59.009000+00:00"
     },
     "1an4hvw8fm1": {
@@ -16657,14 +16657,14 @@
     },
     "869fq0ny1": {
       "name": "BOF-L72-C01 Trabajadora Bodega-Cristian-CSGil",
-      "status": "en proceso",
+      "status": "lanzar",
       "assignee": "Cristian Echeverri",
       "client": "ZENDI",
       "list": "Producción ZENDI",
       "url": "https://app.clickup.com/t/869fq0ny1",
       "date_created": "2026-11-14T00:18:05.979000+00:00",
-      "date_updated": "2026-12-09T17:24:46.516000+00:00",
-      "date_done": null
+      "date_updated": "2026-12-11T21:38:02.561000+00:00",
+      "date_done": "2026-12-11T21:38:02.561000+00:00"
     },
     "869fq0c2n": {
       "name": "TOF-L70-C04 SOY TU ANTOJO-Dayana-CSGil",
